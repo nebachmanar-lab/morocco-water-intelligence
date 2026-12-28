@@ -1,0 +1,66 @@
+dam,basin,province,month,alert_type,fill_previous_month_pct,fill_month_mean_pct,fill_month_max_pct,heavy_days,max_daily_mm,max_3day_mm
+ahl_souss,souss_massa,Chtouka-Aït Baha,2026-01,dam crossed 90% during heavy-rain month,9.0,100.0,102.0,1,33.0,85.00000000000003
+ain_koreima,bouregreg_chaouia,Rabat,2024-02,heavy rain while dam already >=90%,100.0,100.0,102.0,1,60.1,66.50000000000001
+ain_koreima,bouregreg_chaouia,Rabat,2025-12,heavy rain while dam already >=90%,100.0,100.0,102.0,1,58.0,80.70000000000002
+ait_ouarda,oum_er_rbia,Azilal,2024-02,dam crossed 90% during heavy-rain month,78.5,91.0,91.0,1,44.3,60.40000000000002
+ait_ouarda,oum_er_rbia,Azilal,2025-12,heavy rain while dam already >=90%,100.0,93.6,93.6,1,44.6,61.200000000000024
+ajras,loukkos,Tétouan,2021-01,dam crossed 90% during heavy-rain month,72.7,90.9,90.9,2,41.5,94.79999999999994
+al_wahda,sebou,Ouezzane,2026-02,dam crossed 90% during heavy-rain month,64.3,93.8,93.8,5,70.5,141.5
+assif_taguenza,souss_massa,Inezgane-Aït Melloul,2021-01,heavy rain while dam already >=90%,100.0,100.0,102.0,2,48.9,111.39999999999999
+assif_taguenza,souss_massa,Inezgane-Aït Melloul,2026-01,dam crossed 90% during heavy-rain month,89.7,100.0,102.0,1,53.9,78.69999999999999
+bab_louta,sebou,Taza,2026-01,dam crossed 90% during heavy-rain month,66.1,100.0,102.0,1,47.6,75.10000000000001
+bouhouda,sebou,Taounate,2025-03,dam crossed 90% during heavy-rain month,48.6,90.3,90.3,4,48.2,128.6
+cherif_al_idrissi,loukkos,Tétouan,2021-01,dam crossed 90% during heavy-rain month,72.8,91.2,91.2,2,41.5,94.79999999999994
+cherif_al_idrissi,loukkos,Tétouan,2022-04,dam crossed 90% during heavy-rain month,81.2,94.0,94.0,1,54.3,81.39999999999992
+cherif_al_idrissi,loukkos,Tétouan,2022-12,dam crossed 90% during heavy-rain month,79.2,100.0,102.0,2,48.6,67.79999999999993
+cherif_al_idrissi,loukkos,Tétouan,2024-02,dam crossed 90% during heavy-rain month,80.9,90.8,90.8,1,54.8,64.49999999999993
+cherif_al_idrissi,loukkos,Tétouan,2024-03,heavy rain while dam already >=90%,90.8,96.9,96.9,2,56.8,107.49999999999993
+cherif_al_idrissi,loukkos,Tétouan,2026-01,dam crossed 90% during heavy-rain month,86.1,100.0,102.0,3,64.2,109.49999999999991
+cherif_al_idrissi,loukkos,Tétouan,2026-02,heavy rain while dam already >=90%,100.0,100.0,102.0,4,75.7,128.5999999999999
+cherif_al_idrissi,loukkos,Tétouan,2026-03,heavy rain while dam already >=90%,100.0,100.0,102.0,1,43.4,59.999999999999915
+dar_khrofa,loukkos,Larache,2026-02,dam crossed 90% during heavy-rain month,39.2,100.0,102.0,6,78.6,141.70000000000005
+essaf,sebou,Taounate,2024-01,dam crossed 90% during heavy-rain month,64.5,92.0,92.0,1,42.4,56.9
+essaf,sebou,Taounate,2024-02,heavy rain while dam already >=90%,92.0,94.0,94.0,2,60.6,92.5
+essaf,sebou,Taounate,2024-03,heavy rain while dam already >=90%,94.0,100.0,102.0,2,52.5,82.80000000000001
+essaf,sebou,Taounate,2024-10,heavy rain while dam already >=90%,95.7,99.8,99.8,1,43.6,62.400000000000006
+garde_du_loukkos,loukkos,Larache,2021-01,heavy rain while dam already >=90%,100.0,100.0,102.0,3,41.9,102.40000000000006
+garde_du_loukkos,loukkos,Larache,2022-12,dam crossed 90% during heavy-rain month,62.0,100.0,102.0,5,83.9,150.50000000000009
+garde_du_loukkos,loukkos,Larache,2025-03,dam crossed 90% during heavy-rain month,64.3,91.0,91.0,4,52.7,99.60000000000008
+garde_du_loukkos,loukkos,Larache,2026-01,heavy rain while dam already >=90%,100.0,100.0,102.0,1,38.8,85.50000000000006
+garde_du_loukkos,loukkos,Larache,2026-02,heavy rain while dam already >=90%,100.0,100.0,102.0,6,78.6,141.70000000000005
+hammou_ourzag,moulouya,Figuig,2024-09,dam crossed 90% during heavy-rain month,26.5,100.0,102.0,1,57.5,62.29999999999998
+ibn_batouta,loukkos,Tanger-Assilah,2021-02,dam crossed 90% during heavy-rain month,71.8,92.1,92.1,1,40.3,66.59999999999995
+ibn_batouta,loukkos,Tanger-Assilah,2026-01,dam crossed 90% during heavy-rain month,33.9,95.1,95.1,5,47.9,101.19999999999999
+ibn_batouta,loukkos,Tanger-Assilah,2026-02,heavy rain while dam already >=90%,95.1,100.0,101.5,4,78.2,137.7
+kasba_tadla,oum_er_rbia,Béni Mellal,2025-12,heavy rain while dam already >=90%,100.0,100.0,102.0,1,46.6,65.1
+moulay_abdellah,souss_massa,Agadir-Ida-Ou-Tanane,2026-01,dam crossed 90% during heavy-rain month,50.0,94.2,94.2,2,49.8,101.69999999999993
+moulay_abderrahmane,tensift,Essaouira,2026-01,dam crossed 90% during heavy-rain month,67.07741935483871,98.43225806451613,109.8,1,40.6,70.50000000000001
+moulay_hassan_ben_el_mehdi,loukkos,Fahs-Anjra,2026-02,dam crossed 90% during heavy-rain month,67.6,100.0,102.0,4,91.1,156.89999999999995
+nakhla,loukkos,Tétouan,2020-03,heavy rain while dam already >=90%,92.5,94.5,94.5,1,51.6,94.29999999999993
+nakhla,loukkos,Tétouan,2021-01,heavy rain while dam already >=90%,90.4,99.3,99.3,2,41.5,94.79999999999994
+nakhla,loukkos,Tétouan,2022-04,dam crossed 90% during heavy-rain month,75.4,95.0,95.0,1,54.3,81.39999999999992
+nakhla,loukkos,Tétouan,2022-12,dam crossed 90% during heavy-rain month,49.6,90.7,90.7,2,48.6,67.79999999999993
+nakhla,loukkos,Tétouan,2026-02,dam crossed 90% during heavy-rain month,89.5,91.6,91.6,4,75.7,128.5999999999999
+nakhla,loukkos,Tétouan,2026-03,heavy rain while dam already >=90%,91.6,88.2,88.2,1,43.4,59.999999999999915
+oued_el_makhazine,loukkos,Larache,2020-03,heavy rain while dam already >=90%,95.7,95.5,95.5,1,48.1,50.10000000000006
+oued_el_makhazine,loukkos,Larache,2021-01,dam crossed 90% during heavy-rain month,82.0,100.0,100.5,3,41.9,102.40000000000006
+oued_el_makhazine,loukkos,Larache,2025-03,dam crossed 90% during heavy-rain month,68.0,98.4,98.4,4,52.7,99.60000000000008
+oued_el_makhazine,loukkos,Larache,2026-01,dam crossed 90% during heavy-rain month,73.3,100.0,100.8,1,38.8,85.50000000000006
+oued_el_makhazine,loukkos,Larache,2026-02,heavy rain while dam already >=90%,100.0,100.0,102.0,6,78.6,141.70000000000005
+ouljet_es_soltane,sebou,Khémisset,2025-01,heavy rain while dam already >=90%,100.0,100.0,102.0,1,44.1,44.2
+ouljet_es_soltane,sebou,Khémisset,2026-01,heavy rain while dam already >=90%,100.0,100.0,102.0,1,43.0,76.6
+safi,tensift,Safi,2021-01,heavy rain while dam already >=90%,98.8,94.1,94.1,3,39.1,90.39999999999999
+sidi_mohammed_ben_abdellah,bouregreg_chaouia,Rabat,2025-12,dam crossed 90% during heavy-rain month,68.04482758620689,77.04193548387097,94.4,1,58.0,80.70000000000002
+sidi_mohammed_ben_slimane_el_jazouli,tensift,Essaouira,2026-01,heavy rain while dam already >=90%,100.0,100.0,129.4,1,40.6,70.50000000000001
+smir,loukkos,M'diq-Fnideq,2021-01,dam crossed 90% during heavy-rain month,78.2,94.6,94.6,2,65.4,149.9
+smir,loukkos,M'diq-Fnideq,2021-03,dam crossed 90% during heavy-rain month,89.9,100.0,102.0,1,44.9,66.8
+smir,loukkos,M'diq-Fnideq,2022-03,heavy rain while dam already >=90%,92.7,98.2,98.2,1,49.4,79.7
+smir,loukkos,M'diq-Fnideq,2022-04,heavy rain while dam already >=90%,98.2,100.0,102.0,2,47.0,94.10000000000001
+smir,loukkos,M'diq-Fnideq,2024-03,dam crossed 90% during heavy-rain month,89.0,92.7,92.7,2,52.1,92.4
+smir,loukkos,M'diq-Fnideq,2026-02,dam crossed 90% during heavy-rain month,87.0,100.0,102.0,3,78.4,134.00000000000003
+tanger_med,loukkos,M'diq-Fnideq,2021-03,dam crossed 90% during heavy-rain month,76.0,100.0,102.0,1,44.9,66.8
+tanger_med,loukkos,M'diq-Fnideq,2022-03,heavy rain while dam already >=90%,98.1,89.3,89.3,1,49.4,79.7
+tanger_med,loukkos,M'diq-Fnideq,2022-04,dam crossed 90% during heavy-rain month,89.3,100.0,102.0,2,47.0,94.10000000000001
+tanger_med,loukkos,M'diq-Fnideq,2024-03,dam crossed 90% during heavy-rain month,87.6,100.0,102.0,2,52.1,92.4
+tanger_med,loukkos,M'diq-Fnideq,2026-02,dam crossed 90% during heavy-rain month,80.7,100.0,102.0,3,78.4,134.00000000000003
+yacoub_el_mansour,tensift,Al Haouz,2026-01,dam crossed 90% during heavy-rain month,39.76451612903226,81.8225806451613,108.3,3,40.6,94.09999999999998

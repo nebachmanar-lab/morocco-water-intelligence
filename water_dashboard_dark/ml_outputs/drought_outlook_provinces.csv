@@ -1,0 +1,76 @@
+province,basin,outlook_for_month,spi3_now,p_drought_next_month,drought_outlook
+Agadir-Ida-Ou-Tanane,souss_massa,2026-11,-0.036,0.107,low
+Al Haouz,tensift,2026-11,0.148,0.053,low
+Al Hoceima,loukkos,2026-11,-1.196,0.455,watch
+Aousserd,,2026-11,0.572,0.002,low
+Assa-Zag,draa_oued_noun,2026-11,0.258,0.08,low
+Azilal,oum_er_rbia,2026-11,0.773,0.003,low
+Benslimane,bouregreg_chaouia,2026-11,-0.927,0.364,watch
+Berkane,moulouya,2026-11,-1.067,0.358,watch
+Berrechid,bouregreg_chaouia,2026-11,-0.693,0.35,watch
+Boujdour,,2026-11,0.841,0.001,low
+Boulemane,sebou,2026-11,0.933,0.005,low
+Béni Mellal,oum_er_rbia,2026-11,1.006,0.003,low
+Casablanca,bouregreg_chaouia,2026-11,-0.936,0.5,drought likely
+Chefchaouen,loukkos,2026-11,-2.004,0.72,drought likely
+Chichaoua,tensift,2026-11,0.287,0.026,low
+Chtouka-Aït Baha,souss_massa,2026-11,-0.289,0.222,low
+Driouch,moulouya,2026-11,-0.389,0.198,low
+El Hajeb,sebou,2026-11,-0.022,0.067,low
+El Jadida,oum_er_rbia,2026-11,-0.556,0.237,low
+El Kelâa Des-Sraghna,oum_er_rbia,2026-11,0.118,0.088,low
+Errachidia,guir_ziz_rheris,2026-11,0.986,0.001,low
+Es-Semara,,2026-11,0.195,0.032,low
+Essaouira,tensift,2026-11,0.032,0.111,low
+Fahs-Anjra,loukkos,2026-11,-0.415,0.212,low
+Figuig,guir_ziz_rheris,2026-11,0.202,0.026,low
+Fquih Ben Salah,oum_er_rbia,2026-11,0.285,0.034,low
+Fès,sebou,2026-11,-0.086,0.12,low
+Guelmim,draa_oued_noun,2026-11,0.271,0.098,low
+Guercif,moulouya,2026-11,-0.452,0.123,low
+Ifrane,sebou,2026-11,0.784,0.003,low
+Inezgane-Aït Melloul,souss_massa,2026-11,-0.132,0.165,low
+Jerada,moulouya,2026-11,-1.275,0.51,drought likely
+Khouribga,oum_er_rbia,2026-11,-0.018,0.067,low
+Khémisset,sebou,2026-11,-0.801,0.35,watch
+Khénifra,oum_er_rbia,2026-11,0.67,0.007,low
+Kénitra,loukkos,2026-11,-1.159,0.572,drought likely
+Larache,loukkos,2026-11,-0.791,0.356,watch
+Laâyoune,draa_oued_noun,2026-11,0.451,0.007,low
+M'diq-Fnideq,loukkos,2026-11,-0.827,0.36,watch
+Marrakech,tensift,2026-11,0.282,0.041,low
+Meknès,sebou,2026-11,-0.725,0.335,watch
+Midelt,moulouya,2026-11,1.2,0.003,low
+Mohammadia,bouregreg_chaouia,2026-11,-0.929,0.434,watch
+Moulay Yacoub,sebou,2026-11,-0.768,0.328,watch
+Médiouna,bouregreg_chaouia,2026-11,-0.613,0.237,low
+Nador,moulouya,2026-11,-0.634,0.211,low
+Nouaceur,bouregreg_chaouia,2026-11,-0.676,0.321,watch
+Ouarzazate,draa_oued_noun,2026-11,0.006,0.059,low
+Oued Ed-Dahab,,2026-11,1.15,0.003,low
+Ouezzane,loukkos,2026-11,-1.918,0.721,drought likely
+Oujda-Angad,moulouya,2026-11,-1.174,0.358,watch
+Rabat,bouregreg_chaouia,2026-11,-1.061,0.531,drought likely
+Rehamna,oum_er_rbia,2026-11,0.28,0.051,low
+Safi,tensift,2026-11,-0.266,0.168,low
+Salé,bouregreg_chaouia,2026-11,-1.069,0.554,drought likely
+Sefrou,sebou,2026-11,0.434,0.022,low
+Settat,bouregreg_chaouia,2026-11,-0.21,0.154,low
+Sidi Bennour,oum_er_rbia,2026-11,-0.268,0.187,low
+Sidi Ifni,draa_oued_noun,2026-11,0.093,0.1,low
+Sidi Kacem,sebou,2026-11,-1.382,0.57,drought likely
+Sidi Slimane,sebou,2026-11,-0.865,0.383,watch
+Skhirate-Témara,bouregreg_chaouia,2026-11,-1.308,0.533,drought likely
+Tan-Tan,,2026-11,-0.131,0.11,low
+Tanger-Assilah,loukkos,2026-11,-0.637,0.253,watch
+Taounate,sebou,2026-11,-1.289,0.491,watch
+Taourirt,moulouya,2026-11,-1.144,0.405,watch
+Tarfaya,draa_oued_noun,2026-11,0.511,0.005,low
+Taroudannt,souss_massa,2026-11,0.086,0.09,low
+Tata,souss_massa,2026-11,-0.096,0.122,low
+Taza,sebou,2026-11,-0.381,0.13,low
+Tinghir,guir_ziz_rheris,2026-11,1.19,0.001,low
+Tiznit,souss_massa,2026-11,-0.277,0.232,low
+Tétouan,loukkos,2026-11,-1.033,0.455,watch
+Youssoufia,tensift,2026-11,0.527,0.015,low
+Zagora,draa_oued_noun,2026-11,0.851,0.001,low

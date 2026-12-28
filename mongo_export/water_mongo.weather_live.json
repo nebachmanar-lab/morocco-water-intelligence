@@ -1,0 +1,3750 @@
+[{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3163"
+  },
+  "province": "Agadir-Ida-Ou-Tanane",
+  "hcp_code": "9001",
+  "location": {
+    "lat": 30.64438,
+    "lon": -9.60217
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 10.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3164"
+  },
+  "province": "Al Haouz",
+  "hcp_code": "7041",
+  "location": {
+    "lat": 31.28067,
+    "lon": -7.92457
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 6.8
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 2.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3165"
+  },
+  "province": "Al Hoceima",
+  "hcp_code": "1051",
+  "location": {
+    "lat": 34.96643,
+    "lon": -4.18541
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 3.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.75
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3166"
+  },
+  "province": "Aousserd",
+  "hcp_code": "12066",
+  "location": {
+    "lat": 22.07246,
+    "lon": -14.44523
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 18.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3167"
+  },
+  "province": "Assa-Zag",
+  "hcp_code": "10071",
+  "location": {
+    "lat": 27.9783,
+    "lon": -9.49356
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 14.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3168"
+  },
+  "province": "Azilal",
+  "hcp_code": "5081",
+  "location": {
+    "lat": 31.87023,
+    "lon": -6.43225
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 2.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 5.2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 5.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3169"
+  },
+  "province": "Béni Mellal",
+  "hcp_code": "5091",
+  "location": {
+    "lat": 32.45148,
+    "lon": -5.9802
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 4.1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 3.4
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316a"
+  },
+  "province": "Benslimane",
+  "hcp_code": "6111",
+  "location": {
+    "lat": 33.51366,
+    "lon": -7.05889
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 4.9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316b"
+  },
+  "province": "Berkane",
+  "hcp_code": "2113",
+  "location": {
+    "lat": 34.85642,
+    "lon": -2.47381
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.3,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316c"
+  },
+  "province": "Berrechid",
+  "hcp_code": "6117",
+  "location": {
+    "lat": 33.2586,
+    "lon": -7.61505
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2.4
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316d"
+  },
+  "province": "Boujdour",
+  "hcp_code": "11121",
+  "location": {
+    "lat": 25.53126,
+    "lon": -13.35307
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 17,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316e"
+  },
+  "province": "Boulemane",
+  "hcp_code": "3131",
+  "location": {
+    "lat": 33.24762,
+    "lon": -3.91021
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e316f"
+  },
+  "province": "Casablanca",
+  "hcp_code": "6141",
+  "location": {
+    "lat": 33.56737,
+    "lon": -7.61881
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 11,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 3.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3170"
+  },
+  "province": "Chefchaouen",
+  "hcp_code": "1151",
+  "location": {
+    "lat": 35.09873,
+    "lon": -5.00898
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 10.4
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 8.55
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 1.2
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.1
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3171"
+  },
+  "province": "Chichaoua",
+  "hcp_code": "7161",
+  "location": {
+    "lat": 31.29872,
+    "lon": -8.84828
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3172"
+  },
+  "province": "Chtouka-Aït Baha",
+  "hcp_code": "9163",
+  "location": {
+    "lat": 30.00793,
+    "lon": -9.33896
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 12.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3173"
+  },
+  "province": "Driouch",
+  "hcp_code": "2167",
+  "location": {
+    "lat": 34.91476,
+    "lon": -3.54355
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3174"
+  },
+  "province": "El Hajeb",
+  "hcp_code": "3171",
+  "location": {
+    "lat": 33.69875,
+    "lon": -5.49286
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 4.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 7.6
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 3.2
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3175"
+  },
+  "province": "El Jadida",
+  "hcp_code": "6181",
+  "location": {
+    "lat": 33.07412,
+    "lon": -8.37674
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 9.6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.2
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3176"
+  },
+  "province": "El Kelâa Des-Sraghna",
+  "hcp_code": "7191",
+  "location": {
+    "lat": 32.04398,
+    "lon": -7.38412
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.7
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3177"
+  },
+  "province": "Errachidia",
+  "hcp_code": "8201",
+  "location": {
+    "lat": 31.13255,
+    "lon": -4.2109
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.8
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3178"
+  },
+  "province": "Essaouira",
+  "hcp_code": "7211",
+  "location": {
+    "lat": 31.36255,
+    "lon": -9.5074
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3179"
+  },
+  "province": "Es-Semara",
+  "hcp_code": "11221",
+  "location": {
+    "lat": 26.89818,
+    "lon": -10.46652
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 17.6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0.2
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317a"
+  },
+  "province": "Fahs-Anjra",
+  "hcp_code": "1227",
+  "location": {
+    "lat": 35.75148,
+    "lon": -5.6033
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 17.5
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 7.95
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 1.2
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317b"
+  },
+  "province": "Fès",
+  "hcp_code": "3231",
+  "location": {
+    "lat": 33.96159,
+    "lon": -4.90896
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 14.5
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.4
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 1.5
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317c"
+  },
+  "province": "Figuig",
+  "hcp_code": "2251",
+  "location": {
+    "lat": 32.7039,
+    "lon": -2.62714
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 0.7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 2.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317d"
+  },
+  "province": "Fquih Ben Salah",
+  "hcp_code": "5255",
+  "location": {
+    "lat": 32.42121,
+    "lon": -6.73311
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2.8
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317e"
+  },
+  "province": "Guelmim",
+  "hcp_code": "10261",
+  "location": {
+    "lat": 28.89128,
+    "lon": -9.99093
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 12.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e317f"
+  },
+  "province": "Guercif",
+  "hcp_code": "2265",
+  "location": {
+    "lat": 34.14188,
+    "lon": -3.45096
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 2.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.15
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3180"
+  },
+  "province": "Ifrane",
+  "hcp_code": "3271",
+  "location": {
+    "lat": 33.35293,
+    "lon": -5.25093
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 12.6
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 4.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.8
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3181"
+  },
+  "province": "Inezgane-Aït Melloul",
+  "hcp_code": "9273",
+  "location": {
+    "lat": 30.34965,
+    "lon": -9.44968
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 9.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3182"
+  },
+  "province": "Jerada",
+  "hcp_code": "2275",
+  "location": {
+    "lat": 34.1089,
+    "lon": -2.06062
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": -2.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3183"
+  },
+  "province": "Kénitra",
+  "hcp_code": "4281",
+  "location": {
+    "lat": 34.55653,
+    "lon": -6.35642
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 9.8
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 1.4
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.5
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3184"
+  },
+  "province": "Khémisset",
+  "hcp_code": "4291",
+  "location": {
+    "lat": 33.66575,
+    "lon": -6.26485
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 7.1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.1
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3185"
+  },
+  "province": "Khénifra",
+  "hcp_code": "5301",
+  "location": {
+    "lat": 32.96914,
+    "lon": -5.69104
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 2.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 6.4
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.4
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3186"
+  },
+  "province": "Khouribga",
+  "hcp_code": "5311",
+  "location": {
+    "lat": 32.92643,
+    "lon": -6.58768
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3187"
+  },
+  "province": "Laâyoune",
+  "hcp_code": "11321",
+  "location": {
+    "lat": 26.7617,
+    "lon": -12.9797
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 15.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3188"
+  },
+  "province": "Larache",
+  "hcp_code": "1331",
+  "location": {
+    "lat": 35.19588,
+    "lon": -5.85151
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 21
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 14.9
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 3.2
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 2.7
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3189"
+  },
+  "province": "Marrakech",
+  "hcp_code": "7351",
+  "location": {
+    "lat": 31.72033,
+    "lon": -8.15417
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318a"
+  },
+  "province": "M'diq-Fnideq",
+  "hcp_code": "1573",
+  "location": {
+    "lat": 35.75956,
+    "lon": -5.40124
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 11.6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 3.9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.95
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318b"
+  },
+  "province": "Médiouna",
+  "hcp_code": "6355",
+  "location": {
+    "lat": 33.49459,
+    "lon": -7.46763
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 9.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 3.4
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318c"
+  },
+  "province": "Meknès",
+  "hcp_code": "3061",
+  "location": {
+    "lat": 34,
+    "lon": -5.4984
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 14.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.6
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.2
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318d"
+  },
+  "province": "Midelt",
+  "hcp_code": "8363",
+  "location": {
+    "lat": 32.49058,
+    "lon": -4.66522
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 3.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.4
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.8
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318e"
+  },
+  "province": "Mohammadia",
+  "hcp_code": "6371",
+  "location": {
+    "lat": 33.61568,
+    "lon": -7.37362
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 4.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.7
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.2
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.1
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e318f"
+  },
+  "province": "Moulay Yacoub",
+  "hcp_code": "3591",
+  "location": {
+    "lat": 34.11018,
+    "lon": -5.00542
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 19.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 2.35
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.9
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3190"
+  },
+  "province": "Nador",
+  "hcp_code": "2381",
+  "location": {
+    "lat": 35.05174,
+    "lon": -2.82465
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 9.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3191"
+  },
+  "province": "Nouaceur",
+  "hcp_code": "6385",
+  "location": {
+    "lat": 33.40859,
+    "lon": -7.64433
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 9.5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 3.1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3192"
+  },
+  "province": "Ouarzazate",
+  "hcp_code": "8401",
+  "location": {
+    "lat": 30.82534,
+    "lon": -7.2418
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3193"
+  },
+  "province": "Oued Ed-Dahab",
+  "hcp_code": "12391",
+  "location": {
+    "lat": 23.31519,
+    "lon": -13.52245
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 18.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3194"
+  },
+  "province": "Ouezzane",
+  "hcp_code": "1405",
+  "location": {
+    "lat": 34.77929,
+    "lon": -5.47064
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 16.6
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 10.25
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 2.7
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.8
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3195"
+  },
+  "province": "Oujda-Angad",
+  "hcp_code": "2411",
+  "location": {
+    "lat": 34.66833,
+    "lon": -2.03624
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.8
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.75
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 4
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3196"
+  },
+  "province": "Rabat",
+  "hcp_code": "4421",
+  "location": {
+    "lat": 33.96689,
+    "lon": -6.84266
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 10.9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 2
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3197"
+  },
+  "province": "Rehamna",
+  "hcp_code": "7427",
+  "location": {
+    "lat": 32.21816,
+    "lon": -8.07629
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.2
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3198"
+  },
+  "province": "Safi",
+  "hcp_code": "7431",
+  "location": {
+    "lat": 32.24976,
+    "lon": -8.99394
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e3199"
+  },
+  "province": "Salé",
+  "hcp_code": "4441",
+  "location": {
+    "lat": 33.97438,
+    "lon": -6.6557
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 9
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.2
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319a"
+  },
+  "province": "Sefrou",
+  "hcp_code": "3451",
+  "location": {
+    "lat": 33.79309,
+    "lon": -4.64468
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 2.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 2.7
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319b"
+  },
+  "province": "Settat",
+  "hcp_code": "6461",
+  "location": {
+    "lat": 32.77489,
+    "lon": -7.49774
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 1.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319c"
+  },
+  "province": "Sidi Bennour",
+  "hcp_code": "6467",
+  "location": {
+    "lat": 32.58901,
+    "lon": -8.52627
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.8
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319d"
+  },
+  "province": "Sidi Ifni",
+  "hcp_code": "10473",
+  "location": {
+    "lat": 29.32854,
+    "lon": -9.75881
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 11.2,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319e"
+  },
+  "province": "Sidi Kacem",
+  "hcp_code": "4481",
+  "location": {
+    "lat": 34.47991,
+    "lon": -5.57809
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 4.8,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 11.5
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 5.8
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.7
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.2
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e319f"
+  },
+  "province": "Sidi Slimane",
+  "hcp_code": "4491",
+  "location": {
+    "lat": 34.28677,
+    "lon": -6.05391
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.3,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 7.7
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.85
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a0"
+  },
+  "province": "Skhirate-Témara",
+  "hcp_code": "4501",
+  "location": {
+    "lat": 33.74793,
+    "lon": -6.87922
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 5.2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a1"
+  },
+  "province": "Tanger-Assilah",
+  "hcp_code": "1511",
+  "location": {
+    "lat": 35.56108,
+    "lon": -5.853
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 31.2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 17.5
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 2.8
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 2.4
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a2"
+  },
+  "province": "Tan-Tan",
+  "hcp_code": "10521",
+  "location": {
+    "lat": 28.2099,
+    "lon": -11.08772
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 12.7,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a3"
+  },
+  "province": "Taounate",
+  "hcp_code": "3531",
+  "location": {
+    "lat": 34.4411,
+    "lon": -4.9042
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 6.3,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 17.1
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 7.8
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 1.5
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a4"
+  },
+  "province": "Taourirt",
+  "hcp_code": "2533",
+  "location": {
+    "lat": 34.04487,
+    "lon": -2.79583
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 4.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 1.2
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a5"
+  },
+  "province": "Tarfaya",
+  "hcp_code": "11537",
+  "location": {
+    "lat": 27.53679,
+    "lon": -12.57634
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 14.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0.2
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a6"
+  },
+  "province": "Taroudannt",
+  "hcp_code": "9541",
+  "location": {
+    "lat": 30.44577,
+    "lon": -8.49749
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.6,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a7"
+  },
+  "province": "Tata",
+  "hcp_code": "9551",
+  "location": {
+    "lat": 29.38616,
+    "lon": -8.04821
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 12.3,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a8"
+  },
+  "province": "Taza",
+  "hcp_code": "3561",
+  "location": {
+    "lat": 34.28614,
+    "lon": -4.15357
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.3,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 11.2
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 4.1
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31a9"
+  },
+  "province": "Tétouan",
+  "hcp_code": "1571",
+  "location": {
+    "lat": 35.45141,
+    "lon": -5.45265
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 3.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 7.5
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 3
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31aa"
+  },
+  "province": "Tinghir",
+  "hcp_code": "8577",
+  "location": {
+    "lat": 31.31731,
+    "lon": -5.74942
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 5.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31ab"
+  },
+  "province": "Tiznit",
+  "hcp_code": "9581",
+  "location": {
+    "lat": 29.59193,
+    "lon": -9.34777
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 11.4,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.3
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.6
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31ac"
+  },
+  "province": "Youssoufia",
+  "hcp_code": "7585",
+  "location": {
+    "lat": 32.02395,
+    "lon": -8.57251
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 7.9,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0.5
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0.1
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0.3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b1f4b4585d33602ea5e31ad"
+  },
+  "province": "Zagora",
+  "hcp_code": "8587",
+  "location": {
+    "lat": 30.31389,
+    "lon": -5.79381
+  },
+  "fetched_at": {
+    "$date": "2026-12-14T01:49:48.480Z"
+  },
+  "current": {
+    "time": "2026-12-14T01:45",
+    "interval": 900,
+    "temperature_2m": 8.1,
+    "precipitation": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-14",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-15",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-16",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-17",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-18",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation_mm": 0
+    },
+    {
+      "date": "2026-12-20",
+      "precipitation_mm": 0
+    }
+  ]
+}]

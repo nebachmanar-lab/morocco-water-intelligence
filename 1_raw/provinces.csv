@@ -1,0 +1,76 @@
+province,region,hcp_code,area_km2,lat,lon,population_2024,urban_2024,rural_2024
+Agadir-Ida-Ou-Tanane,Région de Souss-Massa,9001,2408.1,30.64438,-9.60217,721431,628004,93427
+Al Haouz,Région de Marrakech-Safi,7041,6089.2,31.28067,-7.92457,642815,132875,509940
+Al Hoceima,Région de Tanger-Tétouan-Al Hoceima,1051,3534.6,34.96643,-4.18541,371527,138977,232550
+Aousserd,Région de Dakhla-Oued Ed-Dahab,12066,60745.4,22.07246,-14.44523,24498,11373,13125
+Assa-Zag,Région de Guelmim-Oued Noun,10071,21213.2,27.9783,-9.49356,53298,20357,32941
+Azilal,Région de Béni Mellal-Khénifra,5081,9589.4,31.87023,-6.43225,574112,113211,460901
+Béni Mellal,Région de Béni Mellal-Khénifra,5091,4471.7,32.45148,-5.9802,580327,350703,229624
+Benslimane,Région de Casablanca-Settat,6111,2503.3,33.51366,-7.05889,279517,152178,127339
+Berkane,Région de l'Oriental,2113,1803.5,34.85642,-2.47381,284061,175510,108551
+Berrechid,Région de Casablanca-Settat,6117,2549.2,33.2586,-7.61505,640657,405860,234797
+Boujdour,Région de Laâyoune-Sakia El Hamra,11121,56240.8,25.53126,-13.35307,65381,57360,8021
+Boulemane,Région de Fès-Meknès,3131,14224.2,33.24762,-3.91021,205411,76063,129348
+Casablanca,Région de Casablanca-Settat,6141,215.0,33.56737,-7.61881,3218036,3218036,0
+Chefchaouen,Région de Tanger-Tétouan-Al Hoceima,1151,3890.8,35.09873,-5.00898,412713,62632,350081
+Chichaoua,Région de Marrakech-Safi,7161,7110.1,31.29872,-8.84828,379079,84361,294718
+Chtouka-Aït Baha,Région de Souss-Massa,9163,3499.8,30.00793,-9.33896,493623,172143,321480
+Driouch,Région de l'Oriental,2167,3000.2,34.91476,-3.54355,188191,58347,129844
+El Hajeb,Région de Fès-Meknès,3171,2134.1,33.69875,-5.49286,267156,142035,125121
+El Jadida,Région de Casablanca-Settat,6181,3865.9,33.07412,-8.37674,914367,376148,538219
+El Kelâa Des-Sraghna,Région de Marrakech-Safi,7191,4109.0,32.04398,-7.38412,560273,177696,382577
+Errachidia,Région de Drâa-Tafilalet,8201,26959.7,31.13255,-4.2109,427572,199190,228382
+Essaouira,Région de Marrakech-Safi,7211,6526.1,31.36255,-9.5074,426719,115467,311252
+Es-Semara,Région de Laâyoune-Sakia El Hamra,11221,64910.1,26.89818,-10.46652,73864,56607,17257
+Fahs-Anjra,Région de Tanger-Tétouan-Al Hoceima,1227,706.5,35.75148,-5.6033,100789,3763,97026
+Fès,Région de Fès-Meknès,3231,311.5,33.96159,-4.90896,1256172,1231023,25149
+Figuig,Région de l'Oriental,2251,34698.3,32.7039,-2.62714,144451,76403,68048
+Fquih Ben Salah,Région de Béni Mellal-Khénifra,5255,2464.0,32.42121,-6.73311,475977,202338,273639
+Guelmim,Région de Guelmim-Oued Noun,10261,10854.6,28.89128,-9.99093,196267,153238,43029
+Guercif,Région de l'Oriental,2265,7181.1,34.14188,-3.45096,215837,80703,135134
+Ifrane,Région de Fès-Meknès,3271,3774.0,33.35293,-5.25093,160904,88895,72009
+Inezgane-Aït Melloul,Région de Souss-Massa,9273,276.5,30.34965,-9.44968,636916,605684,31232
+Jerada,Région de l'Oriental,2275,6938.8,34.1089,-2.06062,103527,62722,40805
+Kénitra,Région de Rabat-Salé-Kénitra,4281,3366.4,34.55653,-6.35642,1284247,744099,540148
+Khémisset,Région de Rabat-Salé-Kénitra,4291,7725.3,33.66575,-6.26485,563036,307932,255104
+Khénifra,Région de Béni Mellal-Khénifra,5301,6716.1,32.96914,-5.69104,370240,244643,125597
+Khouribga,Région de Béni Mellal-Khénifra,5311,4414.0,32.92643,-6.58768,525145,372597,152548
+Laâyoune,Région de Laâyoune-Sakia El Hamra,11321,10759.2,26.7617,-12.9797,295555,291639,3916
+Larache,Région de Tanger-Tétouan-Al Hoceima,1331,2719.6,35.19588,-5.85151,510211,275450,234761
+Marrakech,Région de Marrakech-Safi,7351,2615.4,31.72033,-8.15417,1571580,1134473,437107
+M'diq-Fnideq,Région de Tanger-Tétouan-Al Hoceima,1573,232.2,35.75956,-5.40124,254064,240745,13319
+Médiouna,Région de Casablanca-Settat,6355,227.9,33.49459,-7.46763,345787,173968,171819
+Meknès,Région de Fès-Meknès,3061,1786.6,34.0,-5.4984,942945,780290,162655
+Midelt,Région de Drâa-Tafilalet,8363,12721.2,32.49058,-4.66522,313769,145700,168069
+Mohammadia,Région de Casablanca-Settat,6371,279.2,33.61568,-7.37362,514057,397315,116742
+Moulay Yacoub,Région de Fès-Meknès,3591,1481.4,34.11018,-5.00542,216954,53378,163576
+Nador,Région de l'Oriental,2381,3127.6,35.05174,-2.82465,565987,388378,177609
+Nouaceur,Région de Casablanca-Settat,6385,506.0,33.40859,-7.64433,672324,572840,99484
+Ouarzazate,Région de Drâa-Tafilalet,8401,12004.8,30.82534,-7.2418,304932,129527,175405
+Oued Ed-Dahab,Région de Dakhla-Oued Ed-Dahab,12391,67766.2,23.31519,-13.52245,195467,165463,30004
+Ouezzane,Région de Tanger-Tétouan-Al Hoceima,1405,2140.8,34.77929,-5.47064,274577,74526,200051
+Oujda-Angad,Région de l'Oriental,2411,1837.8,34.66833,-2.03624,572454,518150,54304
+Rabat,Région de Rabat-Salé-Kénitra,4421,113.2,33.96689,-6.84266,515619,515619,0
+Rehamna,Région de Marrakech-Safi,7427,5499.4,32.21816,-8.07629,346108,133645,212463
+Safi,Région de Marrakech-Safi,7431,4093.4,32.24976,-8.99394,719671,369861,349810
+Salé,Région de Rabat-Salé-Kénitra,4441,714.3,33.97438,-6.6557,1089554,1012670,76884
+Sefrou,Région de Fès-Meknès,3451,3460.4,33.79309,-4.64468,304748,172891,131857
+Settat,Région de Casablanca-Settat,6461,6876.9,32.77489,-7.49774,652292,247089,405203
+Sidi Bennour,Région de Casablanca-Settat,6467,3273.7,32.58901,-8.52627,451930,90314,361616
+Sidi Ifni,Région de Guelmim-Oued Noun,10473,3066.0,29.32854,-9.75881,104601,35556,69045
+Sidi Kacem,Région de Rabat-Salé-Kénitra,4481,3136.9,34.47991,-5.57809,545509,176091,369418
+Sidi Slimane,Région de Rabat-Salé-Kénitra,4491,1489.9,34.28677,-6.05391,351199,135060,216139
+Skhirate-Témara,Région de Rabat-Salé-Kénitra,4501,1085.9,33.74793,-6.87922,783475,735707,47768
+Tanger-Assilah,Région de Tanger-Tétouan-Al Hoceima,1511,1025.0,35.56108,-5.853,1494413,1402668,91745
+Tan-Tan,Région de Guelmim-Oued Noun,10521,9517.5,28.2099,-11.08772,94519,90392,4127
+Taounate,Région de Fès-Meknès,3531,5592.6,34.4411,-4.9042,612650,98078,514572
+Taourirt,Région de l'Oriental,2533,7536.5,34.04487,-2.79583,220157,145501,74656
+Tarfaya,Région de Laâyoune-Sakia El Hamra,11537,12236.6,27.53679,-12.57634,16228,11030,5198
+Taroudannt,Région de Souss-Massa,9541,15844.2,30.44577,-8.49749,858162,277865,580297
+Tata,Région de Souss-Massa,9551,26515.0,29.38616,-8.04821,111757,39687,72070
+Taza,Région de Fès-Meknès,3561,6095.1,34.28614,-4.15357,500971,212713,288258
+Tétouan,Région de Tanger-Tétouan-Al Hoceima,1571,1916.1,35.45141,-5.45265,611928,440054,171874
+Tinghir,Région de Drâa-Tafilalet,8577,13421.0,31.31731,-5.74942,323805,79824,243981
+Tiznit,Région de Souss-Massa,9581,5097.9,29.59193,-9.34777,198542,92719,105823
+Youssoufia,Région de Marrakech-Safi,7585,2951.7,32.02395,-8.57251,246148,100576,145572
+Zagora,Région de Drâa-Tafilalet,8587,21025.7,30.31389,-5.79381,285545,53483,232062

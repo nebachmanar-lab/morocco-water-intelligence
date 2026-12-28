@@ -1,0 +1,104 @@
+[{
+  "_id": "flood-safi-2025-12",
+  "type": "flood",
+  "period": "2025-12",
+  "location": {
+    "place": "Safi",
+    "province": "Safi",
+    "region": "Marrakech-Safi"
+  },
+  "facts": {
+    "rain_mm": 60,
+    "rain_duration_hours": 3,
+    "deaths_at_least": 37,
+    "context": "followed 2024, Morocco's hottest year on record"
+  },
+  "sources": [
+    {
+      "publisher": "Associated Press",
+      "title": "Torrential rains and flash floods kill 37 in Moroccan city of Safi",
+      "date": "2025-12"
+    },
+    {
+      "publisher": "Hespress English",
+      "title": "Safi floods followed intense rainfall that dumped 60 millimeters in three hours",
+      "date": "2025-12-16"
+    },
+    {
+      "publisher": "The National",
+      "title": "Flash flooding claims at least 37 lives in Morocco",
+      "date": "2025-12-15"
+    }
+  ]
+},
+{
+  "_id": "flood-ksar-el-kebir-2026",
+  "type": "flood",
+  "period": "2026-01/2026-02",
+  "location": {
+    "place": "Ksar El Kebir",
+    "province": "Larache",
+    "basin": "loukkos",
+    "related_dam_id": "oued_el_makhazine"
+  },
+  "facts": {
+    "rain_mm_since_september_at_least": 600,
+    "dam": "Oued El Makhazine",
+    "dam_fill_pct_of_capacity": 146,
+    "water_released_mm3_at_least": 372,
+    "evacuated_people": 143164,
+    "other_reported_figures": [
+      {
+        "source": "AP headline",
+        "evacuated_people": 140000
+      },
+      {
+        "source": "TimesLIVE, 2026-02-05",
+        "evacuated_people_at_least": 108000
+      }
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Associated Press",
+      "title": "Morocco evacuates 140,000 people as torrential rains and dam releases trigger floods",
+      "date": "2026-02-05"
+    },
+    {
+      "publisher": "Hespress English",
+      "title": "Ksar El Kebir after floods: Damage, measures and what's next",
+      "date": "2026-01-30"
+    },
+    {
+      "publisher": "TimesLIVE",
+      "title": "Moroccans urged to leave flood-risk areas as evacuations exceed 108,000",
+      "date": "2026-02-05"
+    }
+  ]
+},
+{
+  "_id": "drought-zagora-2025",
+  "type": "drought",
+  "period": "2025-05",
+  "location": {
+    "place": "Zagora province",
+    "region": "Draa-Tafilalet",
+    "basin": "draa_oued_noun"
+  },
+  "facts": {
+    "water_supply_gap_days": 17,
+    "residents_protested": true,
+    "water_quality_concern": "some residents say tap water is not safe to drink"
+  },
+  "sources": [
+    {
+      "publisher": "Hespress English",
+      "title": "Villages in Zagora face 17-day water gaps as temperatures rise",
+      "date": "2025-05-26"
+    },
+    {
+      "publisher": "Associated Press",
+      "title": "Water shortages parch Moroccan towns, prompt protests"
+    }
+  ]
+}]

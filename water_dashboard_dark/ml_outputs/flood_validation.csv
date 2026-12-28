@@ -1,0 +1,4 @@
+event,basin,event_month,candidate_alert,limitation
+Ksar El Kebir flood,loukkos,2026-01,True,Monthly basin screening; not a calibrated flood-warning model.
+Safi flash flood,tensift,2025-12,False,Monthly basin screening; not a calibrated flood-warning model.
+Zagora water shortage,draa_oued_noun,2025-05,,Rainfall and storage indicators cannot establish local supply-side causes.

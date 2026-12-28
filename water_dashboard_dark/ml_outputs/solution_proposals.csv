@@ -1,0 +1,10 @@
+basin,fill_now_pct,p_dam_stress,p_dam_high_storage,p_province_drought,shortage_priority,high_storage_priority,priority_level,main_concern,proposed_solutions,provinces_in_basin,why
+bouregreg_chaouia,75.54,0.04,0.159,0.398,0.219,0.159,medium,shortage,Assess efficient irrigation; Assess treated wastewater reuse,10,shortage score 0.22; probability of next-month dam fill >=90% 0.16 (not flood probability)
+draa_oued_noun,54.99,0.49,0.249,0.05,0.27,0.249,medium,shortage,Assess treated wastewater reuse; Assess drought preparedness and storage options; Assess efficient irrigation,7,shortage score 0.27; probability of next-month dam fill >=90% 0.25 (not flood probability)
+guir_ziz_rheris,54.88,0.433,0.09,0.009,0.221,0.09,medium,shortage,Assess efficient irrigation; Assess treated wastewater reuse,3,shortage score 0.22; probability of next-month dam fill >=90% 0.09 (not flood probability)
+loukkos,71.65,0.055,0.106,0.456,0.255,0.106,medium,shortage,Assess efficient irrigation; Assess treated wastewater reuse,9,shortage score 0.26; probability of next-month dam fill >=90% 0.11 (not flood probability)
+moulouya,73.79,0.047,0.338,0.271,0.159,0.338,high,high storage,Strengthen flood preparedness and basin monitoring,8,shortage score 0.16; probability of next-month dam fill >=90% 0.34 (not flood probability)
+oum_er_rbia,59.04,0.503,0.08,0.075,0.289,0.08,medium,shortage,Assess efficient irrigation; Assess treated wastewater reuse,9,shortage score 0.29; probability of next-month dam fill >=90% 0.08 (not flood probability)
+sebou,78.87,0.024,0.224,0.234,0.129,0.224,medium,high storage,Strengthen flood preparedness and basin monitoring,12,shortage score 0.13; probability of next-month dam fill >=90% 0.22 (not flood probability)
+souss_massa,51.31,0.521,0.096,0.156,0.339,0.096,high,shortage,Assess efficient irrigation; Assess treated wastewater reuse; Assess drought preparedness and storage options,6,shortage score 0.34; probability of next-month dam fill >=90% 0.10 (not flood probability)
+tensift,78.11,0.015,0.141,0.069,0.042,0.141,low,none,monitoring only,6,shortage score 0.04; probability of next-month dam fill >=90% 0.14 (not flood probability)

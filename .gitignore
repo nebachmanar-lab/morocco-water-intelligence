@@ -1,0 +1,6 @@
+__pycache__/
+.env
+.venv/
+logs/
+dags/water/results/
+1_raw/weather_daily.csv

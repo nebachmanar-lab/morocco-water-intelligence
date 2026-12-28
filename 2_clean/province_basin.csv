@@ -1,0 +1,76 @@
+province,hcp_code,basin_id,dist_km
+Agadir-Ida-Ou-Tanane,9001,souss_massa,15.3
+Al Haouz,7041,tensift,18.5
+Al Hoceima,1051,loukkos,13.7
+Aousserd,12066,draa_oued_noun,579.7
+Assa-Zag,10071,draa_oued_noun,54.8
+Azilal,5081,oum_er_rbia,26.4
+Béni Mellal,5091,oum_er_rbia,27.1
+Benslimane,6111,bouregreg_chaouia,26.0
+Berkane,2113,moulouya,18.1
+Berrechid,6117,bouregreg_chaouia,22.0
+Boujdour,11121,draa_oued_noun,181.6
+Boulemane,3131,sebou,74.8
+Casablanca,6141,bouregreg_chaouia,26.7
+Chefchaouen,1151,loukkos,30.4
+Chichaoua,7161,tensift,37.4
+Chtouka-Aït Baha,9163,souss_massa,20.9
+Driouch,2167,moulouya,31.5
+El Hajeb,3171,sebou,36.7
+El Jadida,6181,oum_er_rbia,26.6
+El Kelâa Des-Sraghna,7191,oum_er_rbia,36.7
+Errachidia,8201,guir_ziz_rheris,83.9
+Essaouira,7211,tensift,6.5
+Es-Semara,11221,draa_oued_noun,208.0
+Fahs-Anjra,1227,loukkos,10.7
+Fès,3231,sebou,5.7
+Figuig,2251,guir_ziz_rheris,6.2
+Fquih Ben Salah,5255,oum_er_rbia,40.6
+Guelmim,10261,draa_oued_noun,25.2
+Guercif,2265,moulouya,43.9
+Ifrane,3271,sebou,51.5
+Inezgane-Aït Melloul,9273,souss_massa,15.7
+Jerada,2275,moulouya,50.4
+Kénitra,4281,loukkos,63.8
+Khémisset,4291,sebou,10.5
+Khénifra,5301,oum_er_rbia,35.7
+Khouribga,5311,oum_er_rbia,18.2
+Laâyoune,11321,draa_oued_noun,47.9
+Larache,1331,loukkos,8.2
+Marrakech,7351,tensift,39.0
+M'diq-Fnideq,1573,loukkos,5.9
+Médiouna,6355,bouregreg_chaouia,11.9
+Meknès,3061,sebou,20.2
+Midelt,8363,moulouya,35.1
+Mohammadia,6371,bouregreg_chaouia,12.5
+Moulay Yacoub,3591,sebou,11.3
+Nador,2381,moulouya,12.4
+Nouaceur,6385,bouregreg_chaouia,30.3
+Ouarzazate,8401,draa_oued_noun,12.2
+Oued Ed-Dahab,12391,draa_oued_noun,428.6
+Ouezzane,1405,loukkos,32.0
+Oujda-Angad,2411,moulouya,14.1
+Rabat,4421,bouregreg_chaouia,5.9
+Rehamna,7427,oum_er_rbia,45.0
+Safi,7431,tensift,20.0
+Salé,4441,bouregreg_chaouia,9.6
+Sefrou,3451,sebou,8.3
+Settat,6461,bouregreg_chaouia,35.1
+Sidi Bennour,6467,oum_er_rbia,57.8
+Sidi Ifni,10473,draa_oued_noun,11.4
+Sidi Kacem,4481,sebou,37.1
+Sidi Slimane,4491,sebou,30.4
+Skhirate-Témara,4501,bouregreg_chaouia,10.7
+Tanger-Assilah,1511,loukkos,5.6
+Tan-Tan,10521,draa_oued_noun,155.1
+Taounate,3531,sebou,2.8
+Taourirt,2533,moulouya,17.4
+Tarfaya,11537,draa_oued_noun,72.6
+Taroudannt,9541,souss_massa,24.9
+Tata,9551,souss_massa,128.0
+Taza,3561,sebou,34.4
+Tétouan,1571,loukkos,3.6
+Tinghir,8577,guir_ziz_rheris,41.2
+Tiznit,9581,souss_massa,31.6
+Youssoufia,7585,tensift,13.3
+Zagora,8587,draa_oued_noun,92.7

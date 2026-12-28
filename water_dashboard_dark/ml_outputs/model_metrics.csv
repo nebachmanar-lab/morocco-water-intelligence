@@ -1,0 +1,13 @@
+model,test_period,n,MAE_points,RMSE,status_accuracy
+Persistence,2023,968,4.984,10.965,0.875
+Seasonal baseline,2023,968,5.423,10.967,0.85
+Gradient boosting normal-rain,2023,968,4.835,10.461,0.873
+Persistence,2024,948,5.665,12.712,0.853
+Seasonal baseline,2024,948,5.919,12.753,0.836
+Gradient boosting normal-rain,2024,948,5.464,12.553,0.858
+Persistence,2025-26,1673,6.76,13.718,0.82
+Seasonal baseline,2025-26,1673,6.533,13.331,0.826
+Gradient boosting normal-rain,2025-26,1673,6.463,13.383,0.822
+Persistence,AVERAGE,3589,5.803,12.465,0.849
+Seasonal baseline,AVERAGE,3589,5.958,12.351,0.838
+Gradient boosting normal-rain,AVERAGE,3589,5.588,12.132,0.851

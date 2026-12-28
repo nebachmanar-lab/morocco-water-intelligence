@@ -1,0 +1,10 @@
+basin,n_dams,capacity_mcm,volume_now_mcm,lat,lon,fill_now_pct,fill_dry_pct,fill_normal_pct,fill_wet_pct,free_space_mcm,capacity_covered_pct,risk_level,risk_reason
+bouregreg_chaouia,6,1588.7,1200.14,33.54,-6.94,75.54,74.35,75.02,76.86,388.56,98.35,normal,Normal-rain forecast; interpret alongside basin context
+draa_oued_noun,5,969.1,532.92,30.5,-7.52,54.99,54.73,54.97,55.27,436.18,100.0,normal,Normal-rain forecast; interpret alongside basin context
+guir_ziz_rheris,4,514.2,282.21,31.81,-4.21,54.88,55.09,55.37,55.76,231.99,100.0,normal,Normal-rain forecast; interpret alongside basin context
+loukkos,14,1822.1,1305.48,35.39,-5.38,71.65,65.29,71.56,73.0,516.62,100.0,normal,Normal-rain forecast; interpret alongside basin context
+moulouya,6,810.4,597.95,33.67,-3.47,73.79,73.21,73.65,73.83,212.45,99.66,normal,Normal-rain forecast; interpret alongside basin context
+oum_er_rbia,12,5067.5,2991.81,32.29,-6.96,59.04,58.7,59.3,59.42,2075.69,99.81,normal,Normal-rain forecast; interpret alongside basin context
+sebou,14,6710.9,5292.71,34.17,-4.92,78.87,77.86,78.58,82.51,1418.19,100.0,normal,Normal-rain forecast; interpret alongside basin context
+souss_massa,9,733.4,376.28,30.5,-8.98,51.31,50.44,51.15,51.43,357.12,100.0,normal,Normal-rain forecast; interpret alongside basin context
+tensift,9,209.4,163.57,31.5,-8.86,78.11,77.72,78.41,78.84,45.83,100.0,normal,Normal-rain forecast; interpret alongside basin context

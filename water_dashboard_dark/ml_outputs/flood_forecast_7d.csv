@@ -1,0 +1,76 @@
+province,basin,forecast_from,max_daily_mm,max_3day_mm,total_7d_mm,heavy_rain_forecast
+Agadir-Ida-Ou-Tanane,souss_massa,2026-12-14,0.1,0.1,0.1,False
+Al Haouz,tensift,2026-12-14,6.8,9.3,9.3,False
+Al Hoceima,loukkos,2026-12-14,3.0,4.75,5.85,False
+Aousserd,,2026-12-14,0.0,0.0,0.0,False
+Assa-Zag,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False
+Azilal,oum_er_rbia,2026-12-14,5.3,10.5,10.5,False
+Béni Mellal,oum_er_rbia,2026-12-14,4.1,7.5,8.4,False
+Benslimane,bouregreg_chaouia,2026-12-14,4.9,5.4,6.0,False
+Berkane,moulouya,2026-12-14,2.7,3.3000000000000003,3.6,False
+Berrechid,bouregreg_chaouia,2026-12-14,2.4,2.6999999999999997,2.9999999999999996,False
+Boujdour,,2026-12-14,0.0,0.0,0.0,False
+Boulemane,sebou,2026-12-14,0.0,0.0,0.0,False
+Casablanca,bouregreg_chaouia,2026-12-14,3.3,4.2,4.5,False
+Chefchaouen,loukkos,2026-12-14,10.4,20.150000000000002,21.250000000000004,False
+Chichaoua,tensift,2026-12-14,0.3,0.3,0.3,False
+Chtouka-Aït Baha,souss_massa,2026-12-14,0.0,0.0,0.0,False
+Driouch,moulouya,2026-12-14,0.9,0.9,0.9,False
+El Hajeb,sebou,2026-12-14,7.6,8.1,11.3,False
+El Jadida,oum_er_rbia,2026-12-14,1.9,2.1,2.7,False
+El Kelâa Des-Sraghna,oum_er_rbia,2026-12-14,2.0,2.7,2.7,False
+Errachidia,guir_ziz_rheris,2026-12-14,1.8,1.8,1.8,False
+Essaouira,tensift,2026-12-14,0.3,0.3,0.3,False
+Es-Semara,,2026-12-14,0.2,0.2,0.2,False
+Fahs-Anjra,loukkos,2026-12-14,17.5,26.65,27.549999999999997,False
+Fès,sebou,2026-12-14,14.5,17.4,17.7,False
+Figuig,guir_ziz_rheris,2026-12-14,2.3,3.0,3.0,False
+Fquih Ben Salah,oum_er_rbia,2026-12-14,2.8,3.3,3.3,False
+Guelmim,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False
+Guercif,moulouya,2026-12-14,1.2,1.3499999999999999,1.3499999999999999,False
+Ifrane,sebou,2026-12-14,12.6,17.1,18.900000000000002,False
+Inezgane-Aït Melloul,souss_massa,2026-12-14,0.0,0.0,0.0,False
+Jerada,moulouya,2026-12-14,0.9,1.5,2.1,False
+Kénitra,loukkos,2026-12-14,9.8,14.200000000000001,14.700000000000001,False
+Khémisset,sebou,2026-12-14,7.1,8.4,9.5,False
+Khénifra,oum_er_rbia,2026-12-14,6.4,7.800000000000001,8.4,False
+Khouribga,oum_er_rbia,2026-12-14,1.7,1.8,1.8,False
+Laâyoune,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False
+Larache,loukkos,2026-12-14,21.0,39.1,41.800000000000004,False
+Marrakech,tensift,2026-12-14,0.3,0.6,0.6,False
+M'diq-Fnideq,loukkos,2026-12-14,3.9,5.85,5.85,False
+Médiouna,bouregreg_chaouia,2026-12-14,3.4,4.2,4.2,False
+Meknès,sebou,2026-12-14,14.3,15.9,17.1,False
+Midelt,moulouya,2026-12-14,0.8,1.2000000000000002,1.2000000000000002,False
+Mohammadia,bouregreg_chaouia,2026-12-14,4.7,5.6000000000000005,5.7,False
+Moulay Yacoub,sebou,2026-12-14,19.7,22.95,23.55,False
+Nador,moulouya,2026-12-14,2.7,3.0,3.3,False
+Nouaceur,bouregreg_chaouia,2026-12-14,3.1,3.6,3.9,False
+Ouarzazate,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False
+Oued Ed-Dahab,,2026-12-14,0.0,0.0,0.0,False
+Ouezzane,loukkos,2026-12-14,16.6,29.55,31.35,False
+Oujda-Angad,moulouya,2026-12-14,4.0,4.75,6.55,False
+Rabat,bouregreg_chaouia,2026-12-14,10.9,13.200000000000001,14.100000000000001,False
+Rehamna,oum_er_rbia,2026-12-14,1.0,1.2,1.2,False
+Safi,tensift,2026-12-14,0.3,0.3,0.6,False
+Salé,bouregreg_chaouia,2026-12-14,9.0,10.5,11.7,False
+Sefrou,sebou,2026-12-14,2.7,3.3000000000000003,6.0,False
+Settat,bouregreg_chaouia,2026-12-14,1.7,1.8,1.8,False
+Sidi Bennour,oum_er_rbia,2026-12-14,0.8,0.9,1.2,False
+Sidi Ifni,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False
+Sidi Kacem,sebou,2026-12-14,11.5,18.0,19.2,False
+Sidi Slimane,sebou,2026-12-14,7.7,8.55,8.850000000000001,False
+Skhirate-Témara,bouregreg_chaouia,2026-12-14,5.2,5.7,6.3,False
+Tanger-Assilah,loukkos,2026-12-14,31.2,51.5,53.9,False
+Tan-Tan,,2026-12-14,0.0,0.0,0.0,False
+Taounate,sebou,2026-12-14,17.1,25.500000000000004,27.000000000000004,False
+Taourirt,moulouya,2026-12-14,1.2,1.5,1.8,False
+Tarfaya,draa_oued_noun,2026-12-14,0.2,0.2,0.2,False
+Taroudannt,souss_massa,2026-12-14,0.6,0.6,0.6,False
+Tata,souss_massa,2026-12-14,0.0,0.0,0.0,False
+Taza,sebou,2026-12-14,11.2,15.6,15.9,False
+Tétouan,loukkos,2026-12-14,7.5,10.8,11.700000000000001,False
+Tinghir,guir_ziz_rheris,2026-12-14,0.0,0.0,0.0,False
+Tiznit,souss_massa,2026-12-14,0.6,0.8999999999999999,1.0,False
+Youssoufia,tensift,2026-12-14,0.5,0.6,0.8999999999999999,False
+Zagora,draa_oued_noun,2026-12-14,0.0,0.0,0.0,False

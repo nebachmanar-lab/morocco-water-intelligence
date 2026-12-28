@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080f1d">
+<title>HydroWatch — Morocco Water Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+ --bg:#080f1d;--bg2:#0c1627;--panel:#101d30;--panel2:#13243a;--line:rgba(151,180,216,.12);
+ --text:#eaf3ff;--muted:#8da3bf;--cyan:#43d9e8;--blue:#4f91ff;--mint:#5ce0b3;
+ --amber:#ffbd69;--red:#ff6b78;--purple:#a98bff;--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 78% -15%,rgba(32,115,160,.22),transparent 34%),radial-gradient(ellipse at 0% 55%,rgba(31,80,135,.12),transparent 38%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;min-height:100vh}
+button,input{font:inherit}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:250px;background:rgba(8,16,30,.94);border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;z-index:100;backdrop-filter:blur(20px)}
+.brand{display:flex;align-items:center;gap:12px;padding:2px 10px 28px}
+.brand-mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#54e1e8,#317dff);display:grid;place-items:center;color:#071426;box-shadow:0 8px 25px #36cde744}
+.brand-mark svg{width:22px;height:22px}
+.brand-name{font:700 18px "Space Grotesk";letter-spacing:-.5px}.brand-sub{font-size:10px;color:var(--muted);letter-spacing:1.8px;text-transform:uppercase;margin-top:2px}
+.nav-label{font-size:10px;color:#607793;letter-spacing:1.6px;text-transform:uppercase;padding:15px 12px 9px;font-weight:700}
+.nav{display:grid;gap:5px}
+.nav a{color:#91a5bf;text-decoration:none;padding:11px 12px;border-radius:11px;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;transition:.2s}
+.nav a svg{width:17px;height:17px;stroke-width:1.8}
+.nav a:hover{background:#14253a;color:#eaf3ff}
+.nav a.active{background:linear-gradient(100deg,rgba(67,217,232,.16),rgba(79,145,255,.08));color:#6de4ee;box-shadow:inset 2px 0 #43d9e8}
+.sidebar-bottom{margin-top:auto}
+.status-box{margin:12px 5px 0;padding:14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#10243a,#0c192b)}
+.status-row{display:flex;align-items:center;gap:8px;font-size:11px;color:#b8c8dc;font-weight:600}
+.dot{width:7px;height:7px;background:var(--mint);border-radius:50%;box-shadow:0 0 12px var(--mint)}
+.status-note{font-size:10px;color:#7188a5;line-height:1.5;margin-top:8px}
+.main{grid-column:2;min-width:0;padding:0 34px 45px}
+.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:16px}
+.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:#e6f2ff;font-weight:600}
+.top-actions{display:flex;align-items:center;gap:12px}
+.live-pill{border:1px solid rgba(92,224,179,.22);background:rgba(92,224,179,.08);color:var(--mint);padding:7px 11px;border-radius:30px;font-size:10px;font-weight:700;letter-spacing:.6px;display:flex;align-items:center;gap:7px}
+.live-pill .dot{width:6px;height:6px}
+.icon-btn{border:1px solid var(--line);background:#101d30;color:#9db2cb;width:35px;height:35px;border-radius:10px;display:grid;place-items:center;cursor:pointer}
+.icon-btn:hover{color:var(--cyan);border-color:#43d9e855}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;margin:31px 0 22px;gap:15px}
+.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--cyan);font-weight:700;margin-bottom:8px}
+h1,h2,h3,p{margin-top:0}
+h1{font:600 clamp(25px,3vw,34px) "Space Grotesk";letter-spacing:-1.2px;margin-bottom:7px}
+.subtitle{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+.date-tag{font-size:11px;color:#9bb0c9;border:1px solid var(--line);background:#0d1a2b;padding:9px 12px;border-radius:10px;white-space:nowrap}
+.page{display:none;animation:fadeUp .35s ease}.page.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.grid{display:grid;gap:15px}.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
+.panel{background:linear-gradient(145deg,rgba(18,33,53,.96),rgba(13,26,44,.96));border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:0 12px 34px rgba(0,0,0,.12);min-width:0}
+.kpi{position:relative;overflow:hidden;min-height:132px}
+.kpi:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-35px;top:-45px;background:var(--glow,rgba(67,217,232,.1));filter:blur(2px)}
+.kpi-top{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px;font-weight:600}
+.kpi-icon{width:31px;height:31px;border-radius:10px;background:var(--iconbg,rgba(67,217,232,.1));color:var(--accent,var(--cyan));display:grid;place-items:center}
+.kpi-icon svg{width:16px;height:16px}
+.kpi-value{font:600 29px "Space Grotesk";letter-spacing:-1px;margin:14px 0 4px}
+.kpi-foot{font-size:10px;color:#8197b2}
+.kpi-foot span{color:var(--mint)}
+.content-grid{grid-template-columns:minmax(0,1.55fr) minmax(280px,.85fr);margin-bottom:16px}
+.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:18px}
+.panel-title{font:600 14px "Space Grotesk";margin:0 0 5px}.panel-desc{font-size:10px;color:var(--muted);margin:0}
+.panel-action{border:1px solid var(--line);background:#13243a;color:#9fb4cd;border-radius:8px;padding:6px 9px;font-size:10px;cursor:pointer}
+.chart-wrap{height:230px;position:relative}.chart-wrap.small{height:185px}
+.split-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.mini-stat{padding:11px;background:#0c192a;border:1px solid var(--line);border-radius:11px}
+.mini-stat small{display:block;color:var(--muted);font-size:9px;margin-bottom:5px}.mini-stat strong{font:600 17px "Space Grotesk"}
+.section-title{font:600 15px "Space Grotesk";margin:0 0 13px}
+.basins-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.basin-card{padding:16px;position:relative;overflow:hidden}
+.basin-card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--status,var(--cyan))}
+.basin-name{font:600 13px "Space Grotesk";margin-bottom:12px}
+.basin-status{font-size:11px;font-weight:700;color:var(--status,var(--cyan))}
+.basin-desc{font-size:10px;color:var(--muted);line-height:1.5;margin:7px 0 11px}
+.basin-meta{display:flex;justify-content:space-between;color:#7188a5;font-size:9px;border-top:1px solid var(--line);padding-top:10px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th{text-align:left;color:#7188a5;font-size:9px;text-transform:uppercase;letter-spacing:1px;font-weight:700;padding:10px;border-bottom:1px solid var(--line)}
+td{padding:12px 10px;border-bottom:1px solid rgba(151,180,216,.07);font-size:11px;color:#c6d5e7}
+tr:last-child td{border-bottom:0}
+.status{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border-radius:30px;font-size:9px;font-weight:700;background:rgba(92,224,179,.1);color:var(--mint)}
+.status.warn{background:rgba(255,189,105,.1);color:var(--amber)}.status.danger{background:rgba(255,107,120,.1);color:var(--red)}.status.neutral{background:rgba(169,139,255,.1);color:var(--purple)}
+.progress{height:5px;background:#23364d;border-radius:10px;overflow:hidden;min-width:75px}.progress span{display:block;height:100%;border-radius:10px;background:linear-gradient(90deg,#347fff,#43d9e8)}
+#map{height:570px;border-radius:14px;overflow:hidden;border:1px solid var(--line);z-index:1}
+.map-panel{padding:10px}.map-legend{display:flex;gap:16px;flex-wrap:wrap;padding:12px 8px 3px;color:var(--muted);font-size:10px}
+.legend-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
+.map-meta{font-size:10px;color:var(--muted);margin:0 0 12px}
+.leaflet-container{background:#0d1929}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#102139;color:#eaf3ff}.leaflet-popup-content{font:11px "DM Sans";line-height:1.6}.leaflet-control-layers{background:#102139!important;color:#dcecff!important;border:1px solid #314762!important}.leaflet-control-layers-separator{border-color:#314762!important}
+.tank{height:116px;width:78px;border:2px solid #36516e;border-top:0;border-radius:0 0 17px 17px;position:relative;overflow:hidden;margin:14px auto 10px}
+.tank-fill{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(0deg,#2164c7,#43d9e8);transition:height 1s ease}
+.tank-fill:after{content:"";position:absolute;top:-5px;left:-10%;width:120%;height:10px;border-radius:50%;background:#7beaf0;opacity:.7}
+.tank-value{position:absolute;inset:0;display:grid;place-items:center;font:700 18px "Space Grotesk";text-shadow:0 2px 8px #06101e}
+.dams-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.dam-card{text-align:center;padding:17px}.dam-name{font:600 12px "Space Grotesk";white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dam-note{font-size:9px;color:var(--muted);line-height:1.5}
+.use-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.use-card{display:flex;align-items:center;gap:15px}
+.use-ring{width:64px;height:64px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--cyan) var(--pct),#24364d 0);position:relative}
+.use-ring:before{content:"";position:absolute;inset:6px;background:#112139;border-radius:50%}
+.use-ring strong{position:relative;font:600 14px "Space Grotesk"}
+.use-label{font:600 12px "Space Grotesk";margin-bottom:5px}.use-detail{font-size:9px;color:var(--muted)}
+.solution-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.solution-card{cursor:pointer;transition:.2s;min-height:130px}.solution-card:hover{transform:translateY(-3px);border-color:#43d9e855}
+.solution-no{font:600 11px "Space Grotesk";color:var(--cyan);margin-bottom:13px}.solution-title{font:600 13px "Space Grotesk";margin-bottom:8px}.solution-hint{font-size:10px;color:var(--muted)}
+.solution-detail{margin-top:15px;display:none}.solution-detail.open{display:block}
+.range-row{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:var(--muted);margin:14px 0 8px}
+input[type=range]{width:100%;accent-color:var(--cyan)}
+.estimate{font:600 26px "Space Grotesk";color:var(--mint);margin:8px 0}
+.empty{padding:35px;text-align:center;color:var(--muted);font-size:12px}
+.error-banner{border:1px solid rgba(255,107,120,.25);background:rgba(255,107,120,.07);color:#ff9ca5;padding:12px 15px;border-radius:12px;font-size:11px;margin-bottom:15px}
+.footer{font-size:9px;color:#526984;text-align:center;padding:25px 0 0}
+.mobile-menu{display:none}
+@media(max-width:1100px){.kpi-grid{grid-template-columns:repeat(2,1fr)}.basins-grid{grid-template-columns:repeat(2,1fr)}.dams-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.app{display:block}.sidebar{transform:translateX(-100%);transition:.25s;width:260px}.sidebar.open{transform:translateX(0);box-shadow:20px 0 60px #0009}.main{padding:0 18px 35px}.mobile-menu{display:grid}.topbar{height:66px}.content-grid{grid-template-columns:1fr}.use-grid,.solution-grid{grid-template-columns:repeat(2,1fr)}.page-head{align-items:flex-start;flex-direction:column}.date-tag{display:none}}
+@media(max-width:520px){.kpi-grid{gap:9px}.kpi{padding:13px;min-height:120px}.kpi-value{font-size:24px}.basins-grid,.dams-grid,.use-grid,.solution-grid{grid-template-columns:1fr}.panel{padding:14px}#map{height:470px}.top-actions .live-pill{font-size:0}.top-actions .live-pill .dot{margin:0}.chart-wrap{height:210px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.ml-panel{margin-top:16px;overflow:hidden}
+.ml-table{width:100%;border-collapse:collapse;min-width:680px;font-size:10px}
+.ml-table th{color:#8ea6c2;text-transform:uppercase;letter-spacing:.08em;font-size:9px;font-weight:600;text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.ml-table td{color:#d6e4f5;padding:11px 12px;border-bottom:1px solid rgba(120,150,185,.10);vertical-align:top;line-height:1.55}
+.ml-table tr:last-child td{border-bottom:0}
+.ml-table tr:hover td{background:rgba(67,217,232,.035)}
+.ml-note{font-size:10px;color:var(--muted);line-height:1.65;margin:10px 0 0}
+.ml-empty{padding:22px;color:var(--muted);font-size:11px;text-align:center}
+.ml-risk{display:inline-block;border-radius:20px;padding:4px 8px;background:rgba(67,217,232,.1);color:#70dce8;font-size:9px;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark"><i data-lucide="droplets"></i></div><div><div class="brand-name">HydroWatch</div><div class="brand-sub">Morocco intelligence</div></div></div>
+  <div class="nav-label">Workspace</div>
+  <nav class="nav" id="navigation">
+    <a href="#Overview" data-page="Overview" class="active"><i data-lucide="layout-dashboard"></i>Overview</a>
+    <a href="#Decisions" data-page="Decisions"><i data-lucide="scan-eye"></i>Decision center</a>
+    <a href="#Map" data-page="Map"><i data-lucide="map"></i>Water map</a>
+    <a href="#Rain" data-page="Rain"><i data-lucide="cloud-rain"></i>Rain & drought</a>
+    <a href="#Dams" data-page="Dams"><i data-lucide="waves"></i>Dam monitoring</a>
+    <a href="#Water use" data-page="Water use"><i data-lucide="chart-pie"></i>Water consumption</a>
+    <a href="#Solutions" data-page="Solutions"><i data-lucide="lightbulb"></i>Solutions lab</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="nav-label">System</div>
+    <div class="status-box"><div class="status-row"><span class="dot"></span><span id="sidebar-status">Connecting to data</span></div><div class="status-note">PostgreSQL · MongoDB · Open-Meteo<br>Morocco water observatory</div></div>
+  </div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:12px"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button><div class="crumb">HYDROWATCH <span style="color:#435a76">/</span> <strong id="crumb">Overview</strong></div></div>
+    <div class="top-actions"><div class="live-pill" id="live-pill"><span class="dot"></span> SYSTEM CONNECTING</div><button class="icon-btn" id="refreshBtn" title="Refresh data"><i data-lucide="refresh-cw"></i></button></div>
+  </header>
+  <section class="page active" id="page-Overview">
+    <div class="page-head"><div><div class="eyebrow">National water observatory</div><h1>Water intelligence, at a glance.</h1><p class="subtitle">A live operational picture of Morocco's water resources and changing conditions.</p></div><div class="date-tag" id="today">MOROCCO · LIVE OVERVIEW</div></div>
+    <div id="overview-errors"></div>
+    <div class="grid kpi-grid" id="kpis">
+      <div class="panel kpi"><div class="kpi-top">Dam filling average <span class="kpi-icon"><i data-lucide="waves"></i></span></div><div class="kpi-value">—</div><div class="kpi-foot">Waiting for measurements</div></div>
+      <div class="panel kpi"><div class="kpi-top">Monitored dams <span class="kpi-icon"><i data-lucide="landmark"></i></span></div><div class="kpi-value">—</div><div class="kpi-foot">Connected locations</div></div>
+      <div class="panel kpi"><div class="kpi-top">Basin coverage <span class="kpi-icon"><i data-lucide="map-pinned"></i></span></div><div class="kpi-value">—</div><div class="kpi-foot">Hydrological basins</div></div>
+      <div class="panel kpi"><div class="kpi-top">Weather feed <span class="kpi-icon"><i data-lucide="cloud-sun"></i></span></div><div class="kpi-value">—</div><div class="kpi-foot">Open-Meteo forecast</div></div>
+    </div>
+    <div class="grid content-grid">
+      <div class="panel"><div class="panel-head"><div><h3 class="panel-title">Rainfall pattern</h3><p class="panel-desc">Monthly rainfall across monitored basins</p></div><span class="status neutral">RAINFALL · MM</span></div><div class="chart-wrap"><canvas id="overviewRain"></canvas></div></div>
+      <div class="panel"><div class="panel-head"><div><h3 class="panel-title">Dam capacity snapshot</h3><p class="panel-desc">Latest available filling measurements</p></div></div><div class="chart-wrap small"><canvas id="overviewDams"></canvas></div><div class="split-stats"><div class="mini-stat"><small>Lowest filling</small><strong id="lowestFill">—</strong></div><div class="mini-stat"><small>Highest filling</small><strong id="highestFill">—</strong></div></div></div>
+    </div>
+    <div class="panel" style="margin-bottom:16px"><div class="panel-head"><div><h3 class="panel-title">Basin situation</h3><p class="panel-desc">Quick read of rainfall, drought indicators and dam levels</p></div><button class="panel-action" onclick="go('Decisions')">View decisions ↗</button></div><div class="grid basins-grid" id="basin-cards"></div></div>
+    <div class="panel"><div class="panel-head"><div><h3 class="panel-title">Dam watchlist</h3><p class="panel-desc">Most critical latest filling levels</p></div><button class="panel-action" onclick="go('Dams')">All dams ↗</button></div><div class="table-wrap" id="watchlist"></div></div>
+  </section>
+  <section class="page" id="page-Decisions">
+    <div class="page-head"><div><div class="eyebrow">Operational recommendations</div><h1>Decision center</h1><p class="subtitle">Situation signals based on basin rainfall, drought index and dam filling levels.</p></div></div>
+    <div class="grid kpi-grid" id="decision-kpis"></div><div class="grid basins-grid" id="decision-cards"></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Machine-learning basin assessment</h3><p class="panel-desc">Scenario-based storage outlook and model-assisted priorities</p></div><span class="status neutral">ML OUTPUTS</span></div><div id="ml-basin-risk" class="table-wrap"></div></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Proposed basin actions</h3><p class="panel-desc">Analytical suggestions for further assessment, not validated intervention outcomes</p></div></div><div id="ml-basin-actions" class="table-wrap"></div></div>
+    <div class="grid content-grid ml-panel"><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Dam forecast model evaluation</h3><p class="panel-desc">Temporal test results · lower MAE and RMSE are better</p></div></div><div id="ml-model-metrics" class="table-wrap"></div></div><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Risk classifier evaluation</h3><p class="panel-desc">AUC compared with baseline; historical evaluation only</p></div></div><div id="ml-risk-metrics" class="table-wrap"></div></div></div>
+  </section>
+  <section class="page" id="page-Map">
+    <div class="page-head"><div><div class="eyebrow">Geospatial intelligence</div><h1>Water resources map</h1><p class="subtitle">Explore Morocco’s real geography, mapped rivers and lakes, named dams and reservoir locations.</p></div></div>
+    <div class="panel map-panel"><p class="map-meta" id="map-coords">Select a location on the map to inspect its coordinates.</p><div id="map"></div><div class="map-legend"><span><i class="legend-dot" style="background:#ff6b78"></i>Critical dam</span><span><i class="legend-dot" style="background:#ffbd69"></i>Watch</span><span><i class="legend-dot" style="background:#5ce0b3"></i>Normal</span><span><i class="legend-dot" style="background:#3296ff"></i>Reservoir location</span><span><i class="legend-dot" style="background:#4f91ff"></i>Rain forecast</span></div></div>
+  </section>
+  <section class="page" id="page-Rain">
+    <div class="page-head"><div><div class="eyebrow">Climate signals</div><h1>Rain & drought analysis</h1><p class="subtitle">Monthly rainfall compared with normal levels, with the latest SPI-3 drought indicator.</p></div></div>
+    <div class="grid kpi-grid" id="rain-kpis"></div><div class="grid" id="rain-charts" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Province drought outlook</h3><p class="panel-desc">Model-estimated probability of reaching the project's drought threshold next month</p></div><span class="status neutral" id="ml-drought-date">OUTLOOK</span></div><div id="ml-drought-table" class="table-wrap"></div></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Seven-day heavy-rain screening</h3><p class="panel-desc">Dated weather-snapshot indicators; screening only, not a flood forecast</p></div><span class="status warn">SCREENING</span></div><div id="ml-rain-screen" class="table-wrap"></div></div>
+  </section>
+  <section class="page" id="page-Dams">
+    <div class="page-head"><div><div class="eyebrow">Infrastructure monitoring</div><h1>Dam monitoring</h1><p class="subtitle">Latest available reservoir filling observations, ranked by capacity level.</p></div></div>
+    <div class="grid kpi-grid" id="dam-kpis"></div><div class="grid dams-grid" id="dam-cards"></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Next-month dam storage forecast</h3><p class="panel-desc">Dry, normal and wet rainfall scenarios from the trained regression model</p></div><span class="status neutral" id="ml-dam-date">FORECAST</span></div><div id="ml-dam-forecast" class="table-wrap"></div></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Dam storage-risk probabilities</h3><p class="panel-desc">Estimated storage thresholds — these are not flood probabilities</p></div></div><div id="ml-dam-risk" class="table-wrap"></div></div>
+  </section>
+  <section class="page" id="page-Water use">
+    <div class="page-head"><div><div class="eyebrow">Demand profile</div><h1>Water consumption</h1><p class="subtitle">Sector-level water use from the latest year available in the source database.</p></div></div>
+    <div class="grid content-grid"><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Consumption by sector</h3><p class="panel-desc">Share of recorded water use</p></div></div><div class="chart-wrap"><canvas id="useChart"></canvas></div></div><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Sector breakdown</h3><p class="panel-desc">Recorded volume and share</p></div></div><div id="use-breakdown"></div></div></div><div class="grid use-grid" id="use-cards"></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">National sector water-use estimates</h3><p class="panel-desc">Separate ML-pipeline export based on World Bank indicators; national estimates for 2022</p></div><span class="status neutral">2022 DATA</span></div><div id="ml-water-use" class="table-wrap"></div></div>
+  </section>
+  <section class="page" id="page-Solutions">
+    <div class="page-head"><div><div class="eyebrow">Adaptation & resilience</div><h1>Solutions lab</h1><p class="subtitle">Explore solution records and estimate potential agricultural water savings.</p></div></div>
+    <div class="grid solution-grid" id="solution-cards"></div><div class="panel solution-detail" id="solution-detail"></div>
+    <div class="grid content-grid" style="margin-top:16px"><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Irrigation savings estimator</h3><p class="panel-desc">Scenario model based on agricultural water volume</p></div><span class="status neutral">SCENARIO</span></div><div class="range-row"><label for="savingRange">Water-use reduction</label><strong id="savingPct">10%</strong></div><input id="savingRange" type="range" min="0" max="30" value="10"><div class="estimate" id="savingEstimate">—</div><p class="panel-desc">Estimated annual volume saved. This is a scenario, not a measured saving.</p></div><div class="panel"><div class="panel-head"><div><h3 class="panel-title">Recorded challenges</h3><p class="panel-desc">Events and issues stored in MongoDB</p></div></div><div id="events-list"></div></div></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">ML-supported solution proposals</h3><p class="panel-desc">Rule-based proposals informed by model outputs; effectiveness is not measured</p></div></div><div id="ml-solutions" class="table-wrap"></div></div>
+    <div class="panel ml-panel"><div class="panel-head"><div><h3 class="panel-title">Historical flood-screening candidates</h3><p class="panel-desc">Candidate monthly signals only — not confirmed floods or operational warnings</p></div><span class="status warn">NOT A FLOOD MODEL</span></div><div id="ml-flood-screen" class="table-wrap"></div></div>
+  </section>
+  <div class="footer">HYDROWATCH · MOROCCO WATER INTELLIGENCE · DATA SOURCES: POSTGRESQL, MONGODB & OPEN-METEO</div>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+let D=null, charts={}, map=null, mapInitialized=false;
+const colors={cyan:'#43d9e8',blue:'#4f91ff',mint:'#5ce0b3',amber:'#ffbd69',red:'#ff6b78',purple:'#a98bff'};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=(v,d=1)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString('en-US',{maximumFractionDigits:d});
+const nice=s=>String(s??'').replaceAll('_',' ').replaceAll('-',' ').replace(/\b\w/g,c=>c.toUpperCase());
+const card=h=>`<div class="panel">${h}</div>`;
+const basins=()=>[...new Set((D?.rain||[]).map(r=>r.basin_id).filter(Boolean))].sort();
+const rainOf=b=>(D?.rain||[]).filter(r=>r.basin_id===b).slice(-12);
+const known=()=>[...(D?.dams||[])].filter(d=>d.filling_rate_pct!=null).sort((a,b)=>Number(a.filling_rate_pct)-Number(b.filling_rate_pct));
+const week=b=>Math.max(0,...(D?.prov||[]).filter(p=>p.basin_id===b).map(p=>Number(p.week_mm)||0));
+function decision(fill,b){if(fill==null)return['No official level','neutral','No official dam measurement'];const wet=week(b)>=30;if(fill>=90&&wet)return['Release water early','danger','High filling with heavy forecast rain'];if(fill>=90)return['Watch closely','warn','Dam filling is above 90%'];if(fill<=20)return['Restrict use','danger','Protect drinking-water supply'];if(fill<=40)return['Save water','warn','Low dam filling level'];if(wet)return['Monitor heavy rain','neutral','Forecast rainfall is elevated'];return['Normal operation','good','No immediate signal from current thresholds'];}
+function basinInfo(b){const r=rainOf(b),last=r.at(-1)||{},sum=r.reduce((s,x)=>s+(Number(x.rain_mm)||0),0),normal=r.reduce((s,x)=>s+(Number(x.normal_mm)||0),0),pct=normal?sum/normal*100:null,spi=Number(last.spi_3_months),ds=known().filter(d=>d.basin===b&&Number(d.capacity)>0),fill=ds.length?ds.reduce((s,d)=>s+Number(d.filling_rate_pct)*Number(d.capacity),0)/ds.reduce((s,d)=>s+Number(d.capacity),0):null;
+ let level,desc,color;if(fill!=null&&fill>=85&&week(b)>=30){level='Flood risk';desc='Release water early and warn riverside areas';color=colors.red}else if(spi<=-1||(fill!=null&&fill<=40)){level='Shortage';desc='Prioritise drinking water, efficient irrigation and reuse';color=colors.amber}else if(pct!=null&&pct>=130){level='Surplus';desc='Store water and check dam safety margins';color=colors.cyan}else{level='No urgent problem';desc='Continue monitoring basin conditions';color=colors.mint}
+ return {b,r,last,pct,spi,fill,level,desc,color};}
+function statusClass(fill){return fill==null?'neutral':fill<=20?'danger':fill<=40?'warn':fill>=90?'warn':''}
+function destroyChart(id){if(charts[id]){charts[id].destroy();delete charts[id]}}
+function makeChart(id,config){destroyChart(id);const el=document.getElementById(id);if(!el)return;charts[id]=new Chart(el,config)}
+function chartDefaults(){return{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#91a8c3',boxWidth:8,boxHeight:8,usePointStyle:true,font:{family:'DM Sans',size:10}}},tooltip:{backgroundColor:'#071321',titleColor:'#eaf3ff',bodyColor:'#b8cbe0',borderColor:'#29415d',borderWidth:1,padding:10}},scales:{x:{ticks:{color:'#7890ad',font:{size:9}},grid:{display:false},border:{display:false}},y:{ticks:{color:'#7890ad',font:{size:9}},grid:{color:'rgba(151,180,216,.08)'},border:{display:false}}}}}
+function renderOverview(){
+ const dams=D.dams||[],filled=known(),avg=filled.length?filled.reduce((s,d)=>s+Number(d.filling_rate_pct),0)/filled.length:null;
+ $('#kpis').innerHTML=[
+  ['Dam filling average',avg==null?'—':num(avg)+'%','Latest available observations','waves',colors.cyan],
+  ['Monitored dams',dams.length,'Mapped dam locations','landmark',colors.blue],
+  ['Basin coverage',basins().length,'Hydrological basins in rainfall data','map-pinned',colors.purple],
+  ['Weather feed',D.live?'LIVE':'OFFLINE',D.live?'Open-Meteo forecast connected':'Cached data unavailable','cloud-sun',D.live?colors.mint:colors.amber]
+ ].map(([t,v,f,ic,c])=>`<div class="panel kpi" style="--accent:${c};--iconbg:${c}18;--glow:${c}18"><div class="kpi-top">${t}<span class="kpi-icon"><i data-lucide="${ic}"></i></span></div><div class="kpi-value" style="${v==='LIVE'?'color:'+c:''}">${v}</div><div class="kpi-foot">${f}</div></div>`).join('');
+ const monthly={};(D.rain||[]).forEach(r=>{const k=String(r.month).slice(0,7);monthly[k]??={rain:0,normal:0};monthly[k].rain+=Number(r.rain_mm)||0;monthly[k].normal+=Number(r.normal_mm)||0});
+ const keys=Object.keys(monthly).sort().slice(-10),o=chartDefaults();
+ makeChart('overviewRain',{type:'line',data:{labels:keys,datasets:[{label:'Observed rainfall',data:keys.map(k=>monthly[k].rain),borderColor:colors.cyan,backgroundColor:'rgba(67,217,232,.12)',fill:true,tension:.38,pointRadius:2},{label:'Normal rainfall',data:keys.map(k=>monthly[k].normal),borderColor:colors.purple,borderDash:[5,5],tension:.35,pointRadius:0}]},options:{...o,plugins:{...o.plugins,legend:{...o.plugins.legend,position:'bottom'}},scales:{...o.scales,y:{...o.scales.y,beginAtZero:true}}}});
+ const fills=filled.slice().sort((a,b)=>Number(b.filling_rate_pct)-Number(a.filling_rate_pct)).slice(0,7);
+ makeChart('overviewDams',{type:'bar',data:{labels:fills.map(d=>shortName(d.name)),datasets:[{label:'Filling %',data:fills.map(d=>d.filling_rate_pct),backgroundColor:fills.map(d=>Number(d.filling_rate_pct)<=20?colors.red:Number(d.filling_rate_pct)<=40?colors.amber:colors.blue),borderRadius:5,borderSkipped:false}]},options:{...o,indexAxis:'y',plugins:{...o.plugins,legend:{display:false}},scales:{x:{...o.scales.x,max:100,ticks:{...o.scales.x.ticks,callback:v=>v+'%'}},y:{...o.scales.y}}}});
+ $('#lowestFill').textContent=filled.length?num(filled[0].filling_rate_pct)+'%':'—';$('#highestFill').textContent=filled.length?num(filled.at(-1).filling_rate_pct)+'%':'—';
+ $('#basin-cards').innerHTML=basins().map(b=>basinCard(basinInfo(b))).join('')||'<div class="empty">No basin data available.</div>';
+ const critical=filled.slice(0,6);$('#watchlist').innerHTML=damTable(critical);
+}
+function shortName(s){s=String(s||'Unknown');return s.length>18?s.slice(0,16)+'…':s}
+function basinCard(x){return `<div class="panel basin-card" style="--status:${x.color}"><div class="basin-name">${esc(nice(x.b))}</div><div class="basin-status">${esc(x.level)}</div><p class="basin-desc">${esc(x.desc)}</p><div class="basin-meta"><span>Rain ${x.pct==null?'—':num(x.pct,0)+'% of normal'}</span><span>Dams ${x.fill==null?'—':num(x.fill,0)+'%'}</span></div></div>`}
+function damTable(arr){if(!arr.length)return'<div class="empty">No dam filling observations are available.</div>';return `<table><thead><tr><th>Dam</th><th>Basin</th><th>Filling</th><th>Signal</th><th>Observation</th></tr></thead><tbody>${arr.map(d=>{const [label,cl]=decision(Number(d.filling_rate_pct),d.basin);return `<tr><td><strong>${esc(d.name)}</strong></td><td>${esc(nice(d.basin))}</td><td><div style="display:flex;align-items:center;gap:9px"><span>${num(d.filling_rate_pct)}%</span><div class="progress"><span style="width:${Math.max(0,Math.min(100,Number(d.filling_rate_pct)))}%"></span></div></div></td><td><span class="status ${cl}">${esc(label)}</span></td><td>${esc(String(d.obs_date||'').slice(0,10)||'—')}</td></tr>`}).join('')}</tbody></table>`}
+function renderDecisions(){const info=basins().map(basinInfo),risk=info.filter(x=>x.level==='Flood risk'||x.level==='Shortage').length,wet=info.filter(x=>week(x.b)>=30).length;
+ $('#decision-kpis').innerHTML=[['Basins assessed',info.length],['Priority signals',risk],['Heavy-rain basins',wet],['Latest dam records',known().length]].map(([a,b])=>`<div class="panel kpi"><div class="kpi-top">${a}</div><div class="kpi-value">${b}</div><div class="kpi-foot">Based on current available dataset</div></div>`).join('');
+ $('#decision-cards').innerHTML=info.map(basinCard).join('')||'<div class="empty">No basin information available.</div>'}
+function renderRain(){const bs=basins(),all=bs.map(basinInfo),dry=all.filter(x=>x.spi<=-1).length,avg=all.length?all.reduce((s,x)=>s+(x.pct||0),0)/all.length:0;
+ $('#rain-kpis').innerHTML=[['Basins in analysis',bs.length],['Dry SPI signals',dry],['Average rain vs normal',num(avg,0)+'%'],['Weather feed',D.live?'Live':'Unavailable']].map(([a,b])=>`<div class="panel kpi"><div class="kpi-top">${a}</div><div class="kpi-value">${b}</div><div class="kpi-foot">Latest available source data</div></div>`).join('');
+ $('#rain-charts').innerHTML=bs.map((b,i)=>`<div class="panel"><div class="panel-head"><div><h3 class="panel-title">${esc(nice(b))}</h3><p class="panel-desc">Monthly rainfall and normal rainfall · mm</p></div><span class="status ${basinInfo(b).spi<=-1?'warn':'neutral'}">SPI ${num(basinInfo(b).spi,2)}</span></div><div class="chart-wrap"><canvas id="rain-${i}"></canvas></div></div>`).join('')||'<div class="empty">No rainfall records found.</div>';
+ bs.forEach((b,i)=>{const r=rainOf(b),o=chartDefaults();makeChart('rain-'+i,{type:'bar',data:{labels:r.map(x=>String(x.month).slice(0,7)),datasets:[{label:'Observed',data:r.map(x=>x.rain_mm),backgroundColor:'rgba(67,217,232,.72)',borderRadius:4},{label:'Normal',data:r.map(x=>x.normal_mm),type:'line',borderColor:colors.purple,borderDash:[4,4],pointRadius:0,tension:.3}]},options:{...o,plugins:{...o.plugins,legend:{...o.plugins.legend,position:'bottom'}}}})})}
+function renderDams(){const all=known(),avg=all.length?all.reduce((s,d)=>s+Number(d.filling_rate_pct),0)/all.length:0;
+ $('#dam-kpis').innerHTML=[['Dams with level data',all.length],['Average filling',num(avg)+'%'],['Critical ≤ 20%',all.filter(d=>d.filling_rate_pct<=20).length],['Low ≤ 40%',all.filter(d=>d.filling_rate_pct<=40).length]].map(([a,b])=>`<div class="panel kpi"><div class="kpi-top">${a}</div><div class="kpi-value">${b}</div><div class="kpi-foot">Latest recorded level</div></div>`).join('');
+ $('#dam-cards').innerHTML=all.map(d=>{const f=Math.max(0,Math.min(100,Number(d.filling_rate_pct))),[label,cl]=decision(f,d.basin);return `<div class="panel dam-card"><div class="dam-name" title="${esc(d.name)}">${esc(d.name)}</div><div class="tank"><div class="tank-fill" style="height:${f}%"></div><div class="tank-value">${num(f,0)}%</div></div><span class="status ${cl}">${esc(label)}</span><p class="dam-note" style="margin:10px 0 0">${esc(nice(d.basin))}<br>${esc(String(d.obs_date||'').slice(0,10))}</p></div>`}).join('')||'<div class="empty">No dam levels are available. Check the PostgreSQL and MongoDB connections.</div>'}
+function renderUse(){const rows=D.use||[],o=chartDefaults();makeChart('useChart',{type:'doughnut',data:{labels:rows.map(x=>x.sector),datasets:[{data:rows.map(x=>Number(x.share_pct)||0),backgroundColor:[colors.cyan,colors.blue,colors.purple,colors.mint,colors.amber,'#ff7d9a'],borderColor:'#112139',borderWidth:4,hoverOffset:7}]},options:{responsive:true,maintainAspectRatio:false,cutout:'70%',plugins:{legend:{position:'bottom',labels:{color:'#91a8c3',padding:15,boxWidth:8,usePointStyle:true,font:{size:10}}},tooltip:o.plugins.tooltip}}});
+ $('#use-breakdown').innerHTML=rows.map(x=>`<div style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;font-size:10px;margin-bottom:6px"><span>${esc(x.sector)}</span><strong>${num(x.share_pct)}%</strong></div><div class="progress"><span style="width:${Math.max(0,Math.min(100,Number(x.share_pct)||0))}%"></span></div></div>`).join('')||'<div class="empty">No water-use data found.</div>';
+ $('#use-cards').innerHTML=rows.map((x,i)=>`<div class="panel use-card"><div class="use-ring" style="--pct:${Math.max(0,Math.min(100,Number(x.share_pct)||0))}%"><strong>${num(x.share_pct,0)}%</strong></div><div><div class="use-label">${esc(x.sector)}</div><div class="use-detail">${num(x.volume_mm3)} million m³ · ${esc(x.year)}</div></div></div>`).join('')}
+function safeObject(v){if(Array.isArray(v))return v.map(safeObject).join(', ');if(v&&typeof v==='object')return Object.entries(v).map(([k,x])=>`${nice(k)}: ${safeObject(x)}`).join(' · ');return String(v??'').replace(/[<>]/g,'')}
+function solutionTitle(s){return safeObject(s.name?.en??s.name??s.title??s._id??'Water solution').replaceAll('_',' ')}
+function renderSolutions(){const arr=D.solutions||[];$('#solution-cards').innerHTML=arr.map((s,i)=>`<div class="panel solution-card" data-solution="${i}"><div class="solution-no">SOLUTION / ${(i+1).toString().padStart(2,'0')}</div><div class="solution-title">${esc(solutionTitle(s))}</div><div class="solution-hint">Select to explore details <span style="color:var(--cyan)">↗</span></div></div>`).join('')||'<div class="empty">No solution records were returned by MongoDB.</div>';
+ document.querySelectorAll('[data-solution]').forEach(el=>el.addEventListener('click',()=>{const s=arr[Number(el.dataset.solution)],detail=$('#solution-detail');detail.innerHTML=`<div class="panel-head"><div><div class="eyebrow">Selected solution</div><h3 class="panel-title">${esc(solutionTitle(s))}</h3></div><button class="panel-action" id="closeSolution">Close</button></div>${Object.entries(s).filter(([k])=>!['_id','name','title'].includes(k)).map(([k,v])=>`<p style="font-size:11px;color:var(--muted);line-height:1.7"><strong style="color:#dcecff">${esc(nice(k))}</strong><br>${esc(safeObject(v))}</p>`).join('')||'<p class="subtitle">No additional details in this record.</p>'}`;detail.classList.add('open');$('#closeSolution').onclick=()=>detail.classList.remove('open');detail.scrollIntoView({behavior:'smooth',block:'nearest'})}));
+ const agri=Number(D.use?.find(x=>String(x.sector).toLowerCase()==='agriculture')?.volume_mm3)||0;
+ const update=()=>{const p=Number($('#savingRange').value);$('#savingPct').textContent=p+'%';$('#savingEstimate').textContent=num(agri*p/100,2)+' million m³ / year'};$('#savingRange').oninput=update;update();
+ const events=(D.events||[]).filter(e=>e.type!=='test');$('#events-list').innerHTML=events.map(e=>`<div style="padding:10px 0;border-bottom:1px solid var(--line)"><strong style="font-size:11px">${esc(solutionTitle(e))}</strong><div class="panel-desc" style="margin-top:5px">${esc(e.period||e.description||'Recorded event')}</div></div>`).join('')||'<div class="empty">No recorded challenges found.</div>'}
+function initMap(){
+ if(mapInitialized)return;
+ if(!window.L){$('#map').innerHTML='<div class="empty">Map library could not be loaded. Check your internet connection.</div>';return}
+ // Dark, labelled Morocco basemap. Base tiles provide terrain, roads and water;
+ // the reference layer adds city, region and geographic labels. No API key is used.
+ map=L.map('map',{zoomControl:true,scrollWheelZoom:true,minZoom:5,maxZoom:18}).setView([31.8,-7.1],5.7);
+ const esriAttribution='Tiles © Esri, HERE, Garmin, (c) OpenStreetMap contributors, and the GIS user community';
+ const darkBase=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{
+   minZoom:0,maxZoom:18,maxNativeZoom:16,
+   attribution:esriAttribution,
+   crossOrigin:true
+ });
+ const darkLabels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{
+   minZoom:0,maxZoom:18,maxNativeZoom:16,
+   attribution:esriAttribution,
+   crossOrigin:true,
+   pane:'overlayPane'
+ });
+ darkBase.addTo(map);
+ darkLabels.addTo(map);
+ L.control.scale({imperial:false,metric:true,position:'bottomleft'}).addTo(map);
+ const dams=L.layerGroup().addTo(map), reservoirs=L.layerGroup().addTo(map), provinces=L.layerGroup(), rainLayer=L.layerGroup();
+ const pointStyle=(color)=>({radius:7,color:'#ffffff',weight:1.5,fillColor:color,fillOpacity:.96});
+ (D.dams||[]).forEach(d=>{
+   if(d.lat==null||d.lon==null||!Number.isFinite(Number(d.lat))||!Number.isFinite(Number(d.lon)))return;
+   const [label,cl]=decision(d.filling_rate_pct,d.basin),c=cl==='danger'?colors.red:cl==='warn'?colors.amber:colors.mint;
+   L.circleMarker([Number(d.lat),Number(d.lon)],pointStyle(c))
+    .bindTooltip(esc(d.name),{direction:'top',offset:[0,-7],opacity:.96})
+    .bindPopup(`<strong>${esc(d.name)}</strong><br>Basin: ${esc(nice(d.basin))}<br>River: ${esc(d.river||'Unknown')}<br>Filling: ${d.filling_rate_pct==null?'No official level':num(d.filling_rate_pct)+'%'}<br>Signal: ${esc(label)}<br>Capacity: ${esc(d.capacity??'Unknown')} million m³`)
+    .addTo(dams);
+ });
+ // Reservoir rows currently contain point coordinates, not boundary polygons.
+ // Use named point markers; the OSM basemap supplies mapped real water outlines.
+ (D.res||[]).forEach(r=>{
+   if(r.lat==null||r.lon==null||!Number.isFinite(Number(r.lat))||!Number.isFinite(Number(r.lon)))return;
+   const marker=L.circleMarker([Number(r.lat),Number(r.lon)],{radius:6,color:'#eaf8ff',weight:1.5,fillColor:'#3296ff',fillOpacity:1});
+   marker.bindTooltip(esc(r.name||'Reservoir'),{direction:'top',offset:[0,-6],opacity:.96});
+   marker.bindPopup(`<strong>${esc(r.name||'Reservoir')}</strong><br>Type: Reservoir location<br>Maximum recorded water area: ${r.max_water_km2==null?'Not available':num(r.max_water_km2)+' km²'}<br><small>Marker shows the stored reservoir coordinate. Water boundaries are shown where mapped in OpenStreetMap.</small>`);
+   marker.addTo(reservoirs);
+ });
+ (D.prov||[]).forEach(p=>{
+   if(p.lat==null||p.lon==null||!Number.isFinite(Number(p.lat))||!Number.isFinite(Number(p.lon)))return;
+   L.circleMarker([Number(p.lat),Number(p.lon)],{radius:4,color:'#172b43',weight:1,fillColor:'#f2c66d',fillOpacity:.95})
+    .bindTooltip(esc(p.name),{direction:'top',offset:[0,-5]})
+    .bindPopup(`<strong>${esc(p.name)}</strong><br>Basin: ${esc(nice(p.basin_id))}<br>Forecast rainfall (7 days): ${p.week_mm==null?'Not available':num(p.week_mm)+' mm'}`)
+    .addTo(provinces);
+   if(Number(p.week_mm)>=10)L.circle([Number(p.lat),Number(p.lon)],{radius:8000+Number(p.week_mm)*600,stroke:false,fillColor:colors.blue,fillOpacity:.16}).bindTooltip(`${esc(p.name)}: ${num(p.week_mm)} mm in 7 days`).addTo(rainLayer);
+ });
+ L.control.layers({'Esri Dark Gray · Morocco':L.layerGroup([darkBase,darkLabels])},{'Dams':dams,'Reservoir locations':reservoirs,'Province locations':provinces,'Forecast rainfall':rainLayer},{collapsed:false}).addTo(map);
+ map.on('mousemove',e=>$('#map-coords').textContent=`Latitude ${e.latlng.lat.toFixed(4)} · Longitude ${e.latlng.lng.toFixed(4)} · Zoom ${map.getZoom()}`);
+ map.on('tileerror',()=>{$('#map-coords').textContent='Map tiles could not load. Check your internet connection or tile-provider availability.'});
+ mapInitialized=true;
+ setTimeout(()=>map.invalidateSize(),120);
+}
+function go(name){location.hash=encodeURIComponent(name)}
+function showPage(name){const valid=['Overview','Decisions','Map','Rain','Dams','Water use','Solutions'];if(!valid.includes(name))name='Overview';document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));const id='page-'+name;document.getElementById(id)?.classList.add('active');document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===name));$('#crumb').textContent=name;$('#sidebar').classList.remove('open');if(name==='Map')setTimeout(initMap,80);if(name==='Overview')setTimeout(()=>{if(charts.overviewRain)charts.overviewRain.resize();if(charts.overviewDams)charts.overviewDams.resize()},50)}
+
+function mlRows(key){const value=D?.ml?.[key];return Array.isArray(value)?value:[]}
+function mlTable(target, headers, rows, note=''){
+ const el=$(target); if(!el)return;
+ if(!rows.length){el.innerHTML='<div class="ml-empty">No ML export is available for this section.</div>';return}
+ el.innerHTML=`<table class="ml-table"><thead><tr>${headers.map(h=>`<th>${esc(h.label)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${headers.map(h=>`<td>${h.render? h.render(row[h.key],row):esc(row[h.key]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>${note?`<p class="ml-note">${esc(note)}</p>`:''}`;
+}
+const mlPct=(v,d=1)=>v==null?'—':`${num(Number(v)*((Number(v)<=1&&Number(v)>=0)?100:1),d)}%`;
+const mlDate=(v)=>esc(String(v??'—').slice(0,10));
+function renderML(){
+ const m=D?.ml||{};
+ const basinRows=mlRows('basin_risk').map(x=>({...x,basin_name:nice(x.basin)}));
+ mlTable('#ml-basin-risk',[
+  {key:'basin_name',label:'Basin'},{key:'n_dams',label:'Dams'},
+  {key:'fill_now_pct',label:'Current fill',render:v=>`${num(v)}%`},
+  {key:'fill_dry_pct',label:'Dry scenario',render:v=>`${num(v)}%`},
+  {key:'fill_normal_pct',label:'Normal scenario',render:v=>`${num(v)}%`},
+  {key:'fill_wet_pct',label:'Wet scenario',render:v=>`${num(v)}%`},
+  {key:'risk_level',label:'Risk level'}
+ ],basinRows,'Scenario estimates are research outputs and describe the dams represented in the input dataset.');
+ mlTable('#ml-basin-actions',[
+  {key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'main_action',label:'Possible area for assessment'},
+  {key:'volume_below_average_mcm',label:'Below system average (MCM)',render:v=>num(v)}
+ ],mlRows('basin_actions'));
+ const drought=mlRows('drought_outlook_provinces').slice().sort((a,b)=>(Number(b.p_drought_next_month)||0)-(Number(a.p_drought_next_month)||0));
+ mlTable('#ml-drought-table',[
+  {key:'province',label:'Province'},{key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'outlook_for_month',label:'Target month'},
+  {key:'spi3_now',label:'Current SPI-3',render:v=>num(v,2)},
+  {key:'p_drought_next_month',label:'Drought probability',render:v=>mlPct(v)},
+  {key:'drought_outlook',label:'Outlook'}
+ ],drought.slice(0,25),'Showing the 25 highest estimated probabilities. Exported outlook targets November 2026 and is not current beyond that date.');
+ if($('#ml-drought-date'))$('#ml-drought-date').textContent=`TARGET ${m.drought_outlook_for||'—'}`;
+ mlTable('#ml-rain-screen',[
+  {key:'province',label:'Province'},{key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'forecast_from',label:'Snapshot date'},
+  {key:'total_7d_mm',label:'7-day rainfall (mm)',render:v=>num(v)},
+  {key:'max_daily_mm',label:'Max daily (mm)',render:v=>num(v)},
+  {key:'heavy_rain_forecast',label:'Heavy-rain flag',render:v=>v?'<span class="ml-risk">FLAGGED</span>':'—'}
+ ],mlRows('flood_forecast_7d').filter(x=>x.heavy_rain_forecast).concat(mlRows('flood_forecast_7d').filter(x=>!x.heavy_rain_forecast).slice(0,8)),
+ `Weather input snapshot: ${m.weather_snapshot||'—'}. These are rainfall screening indicators, not a calibrated flood prediction.`);
+ const forecasts=mlRows('dam_forecast').slice().sort((a,b)=>(Number(a.fill_normal)||0)-(Number(b.fill_normal)||0));
+ mlTable('#ml-dam-forecast',[
+  {key:'name',label:'Dam'},{key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'fill_observed_month',label:'Observed origin'},
+  {key:'forecast_for',label:'Forecast month'},
+  {key:'fill_dry',label:'Dry',render:v=>`${num(v)}%`},
+  {key:'fill_normal',label:'Normal',render:v=>`${num(v)}%`},
+  {key:'fill_wet',label:'Wet',render:v=>`${num(v)}%`}
+ ],forecasts,`Forecast origin: ${m.forecast_origin||'—'}. Forecast target: ${m.dam_forecast_for||'—'}. Refresh source data before presenting as a future outlook.`);
+ if($('#ml-dam-date'))$('#ml-dam-date').textContent=`TARGET ${m.dam_forecast_for||'—'}`;
+ const risk=mlRows('dam_risk_probabilities').slice().sort((a,b)=>(Number(b.p_critical)||0)-(Number(a.p_critical)||0));
+ mlTable('#ml-dam-risk',[
+  {key:'name',label:'Dam'},{key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'fill_now_pct',label:'Current fill',render:v=>`${num(v)}%`},
+  {key:'p_stress',label:'Stress probability',render:v=>mlPct(v)},
+  {key:'p_critical',label:'Critical probability',render:v=>mlPct(v)},
+  {key:'p_high_storage',label:'High-storage probability',render:v=>mlPct(v)},
+  {key:'most_likely_issue',label:'Most likely issue'}
+ ],risk.slice(0,25),'Thresholds: stress below 50%, critical below 20%, high storage at or above 90%. Probabilities concern dam storage, not flooding.');
+ mlTable('#ml-model-metrics',[
+  {key:'model',label:'Model'},{key:'test_period',label:'Test period'},
+  {key:'MAE_points',label:'MAE (points)',render:v=>num(v,3)},
+  {key:'RMSE',label:'RMSE',render:v=>num(v,3)},
+  {key:'status_accuracy',label:'Status accuracy',render:v=>mlPct(v)}
+ ],mlRows('model_metrics'),'Average Gradient Boosting MAE: 5.588 percentage points. Its improvement over persistence is modest and varies by test period.');
+ mlTable('#ml-risk-metrics',[
+  {key:'model',label:'Classifier'},{key:'test_period',label:'Test period'},
+  {key:'AUC_model',label:'Model AUC',render:v=>num(v,3)},
+  {key:'AUC_baseline',label:'Baseline AUC',render:v=>num(v,3)},
+  {key:'Brier',label:'Brier score',render:v=>num(v,3)}
+ ],mlRows('risk_models_metrics'),'Historical test metrics do not guarantee real-world prediction accuracy.');
+ mlTable('#ml-water-use',[
+  {key:'sector',label:'Sector',render:v=>nice(v)},
+  {key:'share_pct',label:'Share',render:v=>`${num(v)}%`},
+  {key:'m3_per_year',label:'Annual volume (m³)',render:v=>num(v,0)},
+  {key:'data_year',label:'Year'}
+ ],mlRows('water_use_daily'),'National estimates derived from World Bank indicators; not province- or basin-level measurements.');
+ mlTable('#ml-solutions',[
+  {key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'priority_level',label:'Priority'},
+  {key:'main_concern',label:'Main concern',render:v=>nice(v)},
+  {key:'fill_now_pct',label:'Current fill',render:v=>`${num(v)}%`},
+  {key:'proposed_solutions',label:'Proposed solutions'}
+ ],mlRows('solution_proposals'),'Suggestions are rule-based and are not predictions of intervention effectiveness.');
+ const floods=mlRows('flood_events_detected').filter(x=>x.flood_alert===true||String(x.flood_alert).toLowerCase()==='true').slice(-20).reverse();
+ mlTable('#ml-flood-screen',[
+  {key:'month',label:'Month'},{key:'basin',label:'Basin',render:v=>nice(v)},
+  {key:'rain_mm',label:'Rainfall (mm)',render:v=>num(v)},
+  {key:'basin_fill_pct',label:'Basin fill',render:v=>`${num(v)}%`},
+  {key:'alert_interpretation',label:'Interpretation'}
+ ],floods,'Candidate monthly screening flags only. They do not establish that a flood occurred or will occur.');
+}
+
+function renderAll(){renderOverview();renderDecisions();renderRain();renderDams();renderUse();renderSolutions();renderML();if(mapInitialized){map.remove();mapInitialized=false}showPage(decodeURIComponent(location.hash.slice(1))||'Overview');if(window.lucide)lucide.createIcons()}
+async function loadData(){const btn=$('#refreshBtn');btn.style.opacity='.5';$('#sidebar-status').textContent='Refreshing data';try{const res=await fetch('/api',{cache:'no-store'});if(!res.ok)throw new Error(`API returned ${res.status}`);D=await res.json();$('#live-pill').innerHTML=`<span class="dot" style="background:${D.live?colors.mint:colors.amber}"></span>${D.live?'LIVE DATA':'WEATHER OFFLINE'}`;$('#sidebar-status').textContent='API response received';$('#today').textContent='MOROCCO · '+new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}).toUpperCase();$('#overview-errors').innerHTML=D.error?`<div class="error-banner">${esc(D.error)}<br>Some MongoDB-backed panels may be empty. Verify your MongoDB service and MONGO_URL.</div>`:'';renderAll()}catch(e){$('#sidebar-status').textContent='Connection error';$('#live-pill').innerHTML='<span class="dot" style="background:#ff6b78"></span> CONNECTION ERROR';$('#overview-errors').innerHTML=`<div class="error-banner">Could not load dashboard data: ${esc(e.message)}. Make sure the Flask server is running and the database environment variables are configured.</div>`;$('#kpis').innerHTML=`<div class="empty">Dashboard data is unavailable. Check the server terminal for the exact error.</div>`}finally{btn.style.opacity='1';if(window.lucide)lucide.createIcons()}}
+$('#navigation').addEventListener('click',e=>{const a=e.target.closest('a[data-page]');if(a){e.preventDefault();go(a.dataset.page)}});window.addEventListener('hashchange',()=>{if(D)showPage(decodeURIComponent(location.hash.slice(1)))});$('#refreshBtn').addEventListener('click',loadData);$('#menuBtn').addEventListener('click',()=>$('#sidebar').classList.toggle('open'));document.addEventListener('click',e=>{if(window.innerWidth<=800&&!e.target.closest('#sidebar')&&!e.target.closest('#menuBtn'))$('#sidebar').classList.remove('open')});loadData();
+</script>
+</body>
+</html>

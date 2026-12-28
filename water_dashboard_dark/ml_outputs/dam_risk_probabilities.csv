@@ -1,0 +1,80 @@
+dam,name,basin,capacity_mcm,lat,lon,fill_now_pct,p_high_storage,p_stress,p_critical,most_likely_issue
+9_avril_1947,9 Avril 1947,loukkos,300.0,35.528,-5.806,76.5,0.11,0.004,0.002,normal
+abdelmoumen,Abdelmoumen,souss_massa,200.0,30.675,-9.199,35.1,0.006,0.975,0.008,stress
+abou_el_abbas_essabti,Abou El Abbas Essabti,tensift,22.3,31.171,-8.485,86.56,0.22,0.01,0.007,normal
+achbarou,Achbarou,guir_ziz_rheris,1.0,31.155,-5.092,100.0,0.716,0.055,0.011,high_storage_watch
+agdez,Agdez,draa_oued_noun,247.0,30.821,-6.562,100.0,0.952,0.013,0.002,high_storage_watch
+ahl_souss,Ahl Souss,souss_massa,4.7,30.054,-9.128,96.9,0.819,0.045,0.011,high_storage_watch
+ahmed_el_hansali,Ahmed El Hansali,oum_er_rbia,697.4,32.694,-5.888,81.367,0.187,0.005,0.002,normal
+ain_koreima,Aïn Koreima,bouregreg_chaouia,1.3,33.922,-6.808,100.0,0.831,0.02,0.004,high_storage_watch
+ait_messaoud,Aït Messaoud,oum_er_rbia,13.2,32.623,-6.186,46.8,0.013,0.329,0.011,normal
+ait_ouarda,Aït Ouarda,oum_er_rbia,4.0,32.109,-6.51,100.0,0.885,0.014,0.003,high_storage_watch
+ajras,Ajras,loukkos,3.0,35.569,-5.496,68.7,0.107,0.01,0.004,normal
+al_massira,Al Massira,oum_er_rbia,2662.5,32.481,-7.634,41.1,0.008,0.938,0.009,stress
+al_wahda,Al Wahda,sebou,3463.8,34.598,-5.199,76.95,0.062,0.005,0.002,normal
+ali_thelat,Ali Thelat,loukkos,30.0,35.246,-5.291,4.8,0.006,0.971,0.9,critical
+allal_al_fassi,Allal Al Fassi,sebou,63.7,33.932,-4.678,47.8,0.007,0.796,0.003,stress
+aoulouz,Aoulouz,souss_massa,89.0,30.707,-8.116,83.7,0.251,0.013,0.009,normal
+asfalou,Asfalou,sebou,296.5,34.633,-4.19,53.2,0.021,0.192,0.002,normal
+assif_taguenza,Assif Taguenza,souss_massa,0.3,30.483,-9.394,68.6,0.14,0.176,0.011,normal
+bab_louta,Bab Louta,sebou,33.8,34.015,-4.334,90.5,0.208,0.006,0.003,normal
+bin_el_ouidane,Bin El Ouidane,oum_er_rbia,1276.2,32.106,-6.464,79.683,0.145,0.006,0.002,normal
+blad_el_gaada,Blad El Gaâda,sebou,2.9,34.018,-4.954,90.3,0.175,0.021,0.004,normal
+bouhouda,Bouhouda,sebou,55.5,34.61,-4.573,58.1,0.019,0.058,0.002,normal
+cherif_al_idrissi,Chérif Al Idrissi,loukkos,121.7,35.47,-5.42,86.6,0.238,0.004,0.002,normal
+dar_khrofa,Dar Khrofa,loukkos,475.6,35.239,-5.778,80.9,0.188,0.004,0.002,normal
+dkhila,Dkhila,souss_massa,0.7,30.569,-9.286,34.3,0.029,0.854,0.013,stress
+douiss_errachidia,Douiss Errachidia,guir_ziz_rheris,0.9,31.911,-3.511,54.0,0.062,0.251,0.009,normal
+draa_lagragra,Draa Lagragra,tensift,4.3,31.829,-8.603,74.0,0.155,0.025,0.007,normal
+el_himer,El Himer,bouregreg_chaouia,14.0,33.101,-7.342,7.1,0.002,0.992,0.921,critical
+el_kansera,El Kansera,sebou,266.0,34.042,-5.908,81.7,0.153,0.008,0.007,normal
+el_mellah,El Mellah,bouregreg_chaouia,35.0,33.507,-7.34,47.0,0.006,0.844,0.009,stress
+essaf,Essaf,sebou,1.0,34.463,-4.888,91.8,0.32,0.048,0.004,normal
+garde_du_loukkos,Garde du Loukkos,loukkos,4.0,35.161,-6.089,82.4,0.253,0.01,0.004,normal
+hammou_ourzag,Hammou Ourzag,moulouya,1.6,32.728,-2.568,45.2,0.039,0.704,0.063,stress
+hassan_addakhil,Hassan Addakhil,guir_ziz_rheris,286.4,31.994,-4.462,71.2,0.153,0.011,0.003,normal
+hassan_ier,Hassan Ier,oum_er_rbia,229.8,31.814,-6.823,80.92,0.187,0.006,0.002,normal
+hassan_ii,Hassan II,moulouya,355.2,32.794,-4.769,60.0,0.017,0.064,0.002,normal
+ibn_batouta,Ibn Batouta,loukkos,38.5,35.64,-5.732,44.0,0.015,0.717,0.01,stress
+idriss_1er,Idriss 1er,sebou,1085.1,34.162,-4.749,72.5,0.055,0.01,0.002,normal
+imaouene,Imaouene,draa_oued_noun,0.2,29.223,-9.713,100.0,0.787,0.091,0.013,high_storage_watch
+imfout,Imfout,oum_er_rbia,27.0,32.725,-7.927,2.2,0.002,0.989,0.977,critical
+imin_el_kheng,Imin El Kheng,souss_massa,12.0,30.667,-8.532,31.4,0.006,0.962,0.039,stress
+imin_lhad,Imin Lhad,tensift,0.4,31.246,-9.624,4.2,0.008,0.889,0.777,critical
+itzer,Itzer,moulouya,0.7,32.912,-5.082,56.1,0.063,0.222,0.003,normal
+joumoua,Joumoua,loukkos,6.5,34.935,-4.331,21.8,0.009,0.939,0.117,stress
+kaddoussa,Kaddoussa,guir_ziz_rheris,225.9,32.166,-3.786,34.0,0.008,0.971,0.007,stress
+kasba_tadla,Kasba Tadla,oum_er_rbia,0.1,32.588,-6.346,100.0,0.865,0.039,0.003,high_storage_watch
+lalla_takerkoust,Lalla Takerkoust,tensift,50.8,31.355,-8.136,70.557,0.086,0.017,0.007,normal
+m_daz,M'Daz,sebou,700.0,33.682,-4.526,100.0,0.954,0.005,0.002,high_storage_watch
+mahraz,Mahraz,sebou,0.6,33.967,-4.97,45.4,0.04,0.459,0.014,normal
+mansour_eddahbi,Mansour Eddahbi,draa_oued_noun,448.9,30.913,-6.76,50.4,0.011,0.452,0.007,normal
+mechra_hammadi,Mechra Hammadi,moulouya,12.0,34.737,-2.805,59.9,0.016,0.073,0.003,normal
+mohammed_ben_abdelkrim_el_khattabi,Mohammed Ben Abdelkrim El Khattabi,loukkos,33.6,35.086,-3.819,43.0,0.011,0.831,0.009,stress
+mohammed_v,Mohammed V,moulouya,165.9,34.663,-2.938,61.2,0.021,0.062,0.004,normal
+mokhtar_soussi,Mokhtar Soussi,souss_massa,50.0,30.735,-7.98,2.2,0.002,0.988,0.928,critical
+moulay_abdellah,Moulay Abdellah,souss_massa,81.0,30.762,-9.686,90.1,0.466,0.011,0.006,normal
+moulay_abderrahmane,Moulay Abderrahmane,tensift,59.0,31.33,-9.565,81.917,0.17,0.01,0.004,normal
+moulay_hassan_ben_el_mehdi,Moulay Hassan Ben El Mehdi,loukkos,31.0,35.7,-5.503,86.3,0.164,0.004,0.002,normal
+moulay_youssef,Moulay Youssef,oum_er_rbia,142.8,31.646,-7.261,75.2,0.126,0.007,0.003,normal
+nakhla,Nakhla,loukkos,5.7,35.446,-5.408,61.6,0.049,0.027,0.004,normal
+oued_el_makhazine,Oued El Makhazine,loukkos,704.5,34.942,-5.839,65.0,0.025,0.008,0.002,normal
+oued_za,Oued Za,moulouya,275.0,34.207,-2.64,100.0,0.96,0.009,0.002,high_storage_watch
+oulad_abbas,Oulad Abbas,tensift,0.9,31.965,-8.449,75.2,0.142,0.091,0.01,normal
+ouljet_es_soltane,Ouljet Es Soltane,sebou,510.0,33.656,-5.886,100.0,0.957,0.005,0.002,high_storage_watch
+safi,Safi,tensift,2.0,32.324,-9.188,60.5,0.057,0.11,0.008,normal
+sahla,Sahla,sebou,62.0,34.565,-4.67,90.8,0.22,0.006,0.002,normal
+sidi_chahed,Sidi Chahed,sebou,170.0,34.106,-5.32,60.1,0.015,0.058,0.002,normal
+sidi_driss,Sidi Driss,oum_er_rbia,7.0,31.843,-7.076,99.937,0.914,0.008,0.003,high_storage_watch
+sidi_mohammed_ben_abdellah,Sidi Mohammed Ben Abdellah,bouregreg_chaouia,974.8,33.938,-6.751,70.5,0.062,0.015,0.002,normal
+sidi_mohammed_ben_slimane_el_jazouli,Sidi Mohammed Ben Slimane El Jazouli,tensift,12.3,31.1,-9.637,70.203,0.039,0.017,0.005,normal
+sidi_said_maachou,Sidi Saïd Maâchou,oum_er_rbia,2.0,33.16,-8.11,52.1,0.043,0.177,0.006,normal
+smir,Smir,loukkos,43.0,35.686,-5.391,87.3,0.226,0.004,0.002,normal
+taghdout,Taghdout,draa_oued_noun,3.0,30.624,-7.305,47.5,0.02,0.801,0.015,stress
+tamesna,Tamesna,bouregreg_chaouia,57.0,33.199,-7.091,71.5,0.058,0.016,0.002,normal
+tanger_med,Tanger Med,loukkos,25.0,35.866,-5.476,82.0,0.284,0.004,0.004,normal
+tiddas,Tiddas,bouregreg_chaouia,506.6,33.582,-6.318,89.5,0.371,0.008,0.002,normal
+timi_n_outine,Timi N'Outine,oum_er_rbia,5.5,31.666,-7.258,16.5,0.004,0.964,0.879,critical
+tiouine,Tiouine,draa_oued_noun,270.0,30.935,-7.245,21.5,0.004,0.986,0.329,stress
+yacoub_el_mansour,Yacoub El Mansour,tensift,57.4,31.19,-8.088,80.787,0.155,0.01,0.005,normal
+youssef_ben_tachfine,Youssef Ben Tachfine,souss_massa,295.7,29.846,-9.494,50.3,0.016,0.418,0.005,normal
